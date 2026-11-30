@@ -49,7 +49,10 @@ import {
   type PcSlotKey,
 } from './src/shared/types.ts';
 
-const PORT = 3000;
+const PORT =
+  process.env.NODE_ENV === 'production' && !process.env.NGINX_PORT
+    ? Number(process.env.PORT || 3000)
+    : Number(process.env.DEFAULT_APP_PORT || 3000);
 const app = express();
 
 app.set('trust proxy', 1);
@@ -785,6 +788,11 @@ app.get('/api/admin/export/file', requireAdmin, (req: AuthRequest, res) => {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Content-Disposition', `attachment; filename="${safeFilename}"`);
   res.sendFile(resolved);
+});
+
+// Explicit JSON 404 for any unmatched /api/* path
+app.use('/api', (req, res) => {
+  res.status(404).json({ error: `API route not found: ${req.method} ${req.originalUrl}` });
 });
 
 // --- Mount Vite Dev Middleware or Production Static Files ---
