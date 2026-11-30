@@ -1,0 +1,8 @@
+{
+  "path": "src/db/index.ts",
+  "extension": ".ts",
+  "language": "typescript",
+  "sizeBytes": 734,
+  "lineCount": 30,
+  "content": "import { drizzle } from 'drizzle-orm/node-postgres';\nimport { Pool } from 'pg';\nimport * as schema from './schema.ts';\n\ndeclare global {\n  var _postgresPool: Pool | undefined;\n}\n\nexport const createPool = () => {\n  if (!global._postgresPool) {\n    global._postgresPool = new Pool({\n      host: process.env.SQL_HOST,\n      user: process.env.SQL_USER,\n      password: process.env.SQL_PASSWORD,\n      database: process.env.SQL_DB_NAME,\n      max: 10,\n      connectionTimeoutMillis: 15000,\n    });\n\n    global._postgresPool.on('error', (err) => {\n      console.error('Unexpected error on idle SQL pool client:', err);\n    });\n  }\n  return global._postgresPool;\n};\n\nconst pool = createPool();\n\nexport const db = drizzle(pool, { schema });\n"
+}

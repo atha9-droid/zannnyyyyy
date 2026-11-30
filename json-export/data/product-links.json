@@ -1,0 +1,520 @@
+[
+  {
+    "id": "lnk-lap-lenovo-loq-12450hx-3050-1",
+    "productId": "lap-lenovo-loq-12450hx-3050",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Lenovo+LOQ+15+i5+12450HX+RTX+3050",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-lenovo-loq-12450hx-3050-2",
+    "productId": "lap-lenovo-loq-12450hx-3050",
+    "retailerId": "ret-flipkart",
+    "url": "https://www.flipkart.com/search?q=Lenovo+LOQ+i5+12450HX+RTX+3050",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-acer-nitro-v-13420h-3050-1",
+    "productId": "lap-acer-nitro-v-13420h-3050",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Acer+Nitro+V+15+i5+13420H+RTX+3050",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-acer-nitro-v-13420h-3050-2",
+    "productId": "lap-acer-nitro-v-13420h-3050",
+    "retailerId": "ret-croma",
+    "url": "https://www.croma.com/searchB?q=Acer+Nitro+V+15",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-asus-tuf-a15-7535hs-2050-1",
+    "productId": "lap-asus-tuf-a15-7535hs-2050",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=ASUS+TUF+Gaming+A15+Ryzen+5+7535HS",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-asus-tuf-a15-7535hs-2050-2",
+    "productId": "lap-asus-tuf-a15-7535hs-2050",
+    "retailerId": "ret-flipkart",
+    "url": "https://www.flipkart.com/search?q=ASUS+TUF+A15+7535HS",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-hp-victus-5600h-rx6500m-1",
+    "productId": "lap-hp-victus-5600h-rx6500m",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=HP+Victus+15+RTX+3050+16GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-lenovo-loq-7435hs-4060-1",
+    "productId": "lap-lenovo-loq-7435hs-4060",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Lenovo+LOQ+Ryzen+7+7435HS+RTX+4060",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-lenovo-loq-7435hs-4060-2",
+    "productId": "lap-lenovo-loq-7435hs-4060",
+    "retailerId": "ret-flipkart",
+    "url": "https://www.flipkart.com/search?q=Lenovo+LOQ+RTX+4060",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-asus-zenbook-14-oled-ultra5-1",
+    "productId": "lap-asus-zenbook-14-oled-ultra5",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=ASUS+Zenbook+14+OLED+Core+Ultra+5",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-asus-zenbook-14-oled-ultra5-2",
+    "productId": "lap-asus-zenbook-14-oled-ultra5",
+    "retailerId": "ret-croma",
+    "url": "https://www.croma.com/searchB?q=ASUS+Zenbook+14+OLED",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-apple-macbook-air-m3-16gb-1",
+    "productId": "lap-apple-macbook-air-m3-16gb",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=MacBook+Air+M3+16GB+512GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-lap-apple-macbook-air-m3-16gb-2",
+    "productId": "lap-apple-macbook-air-m3-16gb",
+    "retailerId": "ret-croma",
+    "url": "https://www.croma.com/searchB?q=MacBook+Air+M3+16GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-phn-oneplus-nord-ce4-1",
+    "productId": "phn-oneplus-nord-ce4",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=OnePlus+Nord+CE4+256GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-phn-poco-x6-pro-1",
+    "productId": "phn-poco-x6-pro",
+    "retailerId": "ret-flipkart",
+    "url": "https://www.flipkart.com/search?q=POCO+X6+Pro+5G",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-phn-nothing-phone-2a-1",
+    "productId": "phn-nothing-phone-2a",
+    "retailerId": "ret-flipkart",
+    "url": "https://www.flipkart.com/search?q=Nothing+Phone+2a+256GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-phn-iqoo-neo-9-pro-1",
+    "productId": "phn-iqoo-neo-9-pro",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=iQOO+Neo+9+Pro+5G",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-phn-samsung-s24-1",
+    "productId": "phn-samsung-s24",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Samsung+Galaxy+S24+256GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-phn-samsung-s24-2",
+    "productId": "phn-samsung-s24",
+    "retailerId": "ret-flipkart",
+    "url": "https://www.flipkart.com/search?q=Samsung+Galaxy+S24+256GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-tab-xiaomi-pad-6-1",
+    "productId": "tab-xiaomi-pad-6",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Xiaomi+Pad+6+8GB+256GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-tab-oneplus-pad-2-1",
+    "productId": "tab-oneplus-pad-2",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=OnePlus+Pad+2",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-tab-ipad-air-m2-1",
+    "productId": "tab-ipad-air-m2",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Apple+iPad+Air+M2+11+inch",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-ryzen-5-5600-1",
+    "productId": "cpu-ryzen-5-5600",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=Ryzen+5+5600",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-ryzen-5-5600-2",
+    "productId": "cpu-ryzen-5-5600",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=Ryzen+5+5600",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-intel-i5-12400f-1",
+    "productId": "cpu-intel-i5-12400f",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=i5-12400F",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-intel-i5-12400f-2",
+    "productId": "cpu-intel-i5-12400f",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Intel+Core+i5+12400F",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-ryzen-5-7600-1",
+    "productId": "cpu-ryzen-5-7600",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=Ryzen+5+7600",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-ryzen-5-7600-2",
+    "productId": "cpu-ryzen-5-7600",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=Ryzen+5+7600",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-intel-i5-14400f-1",
+    "productId": "cpu-intel-i5-14400f",
+    "retailerId": "ret-primeabgb",
+    "url": "https://www.primeabgb.com/?s=i5-14400F",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-intel-i5-14400f-2",
+    "productId": "cpu-intel-i5-14400f",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=i5-14400F",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-ryzen-7-7800x3d-1",
+    "productId": "cpu-ryzen-7-7800x3d",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=7800X3D",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cpu-intel-i7-14700k-1",
+    "productId": "cpu-intel-i7-14700k",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=14700K",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rx-6600-8gb-1",
+    "productId": "gpu-rx-6600-8gb",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=RX+6600+8GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rx-6600-8gb-2",
+    "productId": "gpu-rx-6600-8gb",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=RX+6600",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rtx-4060-8gb-1",
+    "productId": "gpu-rtx-4060-8gb",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=RTX+4060",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rtx-4060-8gb-2",
+    "productId": "gpu-rtx-4060-8gb",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=RTX+4060+8GB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rx-7700-xt-12gb-1",
+    "productId": "gpu-rx-7700-xt-12gb",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=RX+7700+XT",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rx-7700-xt-12gb-2",
+    "productId": "gpu-rx-7700-xt-12gb",
+    "retailerId": "ret-primeabgb",
+    "url": "https://www.primeabgb.com/?s=RX+7700+XT",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rx-7800-xt-16gb-1",
+    "productId": "gpu-rx-7800-xt-16gb",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=RX+7800+XT",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rx-7800-xt-16gb-2",
+    "productId": "gpu-rx-7800-xt-16gb",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=RX+7800+XT",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rtx-4070-super-12gb-1",
+    "productId": "gpu-rtx-4070-super-12gb",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=RTX+4070+Super",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rtx-4070-super-12gb-2",
+    "productId": "gpu-rtx-4070-super-12gb",
+    "retailerId": "ret-primeabgb",
+    "url": "https://www.primeabgb.com/?s=RTX+4070+Super",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-gpu-rtx-4070-ti-super-16gb-1",
+    "productId": "gpu-rtx-4070-ti-super-16gb",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=RTX+4070+Ti+Super",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mobo-msi-b550m-pro-vdh-wifi-1",
+    "productId": "mobo-msi-b550m-pro-vdh-wifi",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=MSI+B550M+PRO-VDH+WiFi",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mobo-gigabyte-b450m-k-1",
+    "productId": "mobo-gigabyte-b450m-k",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=B450M+K",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mobo-msi-b650m-gaming-wifi-1",
+    "productId": "mobo-msi-b650m-gaming-wifi",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=MSI+B650M+Gaming+WiFi",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mobo-gigabyte-b760m-ds3h-ddr4-1",
+    "productId": "mobo-gigabyte-b760m-ds3h-ddr4",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=B760M+DS3H+AX+DDR4",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mobo-msi-pro-z790-p-wifi-ddr5-1",
+    "productId": "mobo-msi-pro-z790-p-wifi-ddr5",
+    "retailerId": "ret-primeabgb",
+    "url": "https://www.primeabgb.com/?s=MSI+PRO+Z790-P+WiFi",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ram-gskill-16gb-ddr4-3200-1",
+    "productId": "ram-gskill-16gb-ddr4-3200",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=Ripjaws+16GB+3200",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ram-corsair-32gb-ddr4-3200-1",
+    "productId": "ram-corsair-32gb-ddr4-3200",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=Corsair+32GB+DDR4",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ram-adata-16gb-ddr5-5200-1",
+    "productId": "ram-adata-16gb-ddr5-5200",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=XPG+Lancer+16GB+DDR5",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ram-gskill-32gb-ddr5-6000-1",
+    "productId": "ram-gskill-32gb-ddr5-6000",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=Flare+X5+32GB+6000",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ssd-wd-sn580-1tb-1",
+    "productId": "ssd-wd-sn580-1tb",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=WD+Blue+SN580+1TB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ssd-wd-sn580-1tb-2",
+    "productId": "ssd-wd-sn580-1tb",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=SN580+1TB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ssd-crucial-p3-500gb-1",
+    "productId": "ssd-crucial-p3-500gb",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Crucial+P3+500GB+NVMe",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-ssd-samsung-990-pro-2tb-1",
+    "productId": "ssd-samsung-990-pro-2tb",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Samsung+990+Pro+2TB",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-hdd-seagate-barracuda-2tb-1",
+    "productId": "hdd-seagate-barracuda-2tb",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Seagate+Barracuda+2TB+HDD",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-psu-msi-mag-a550bn-1",
+    "productId": "psu-msi-mag-a550bn",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=MAG+A550BN",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-psu-deepcool-pk650d-1",
+    "productId": "psu-deepcool-pk650d",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=PK650D",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-psu-msi-mag-a750gl-gold-1",
+    "productId": "psu-msi-mag-a750gl-gold",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=A750GL",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-psu-corsair-rm850e-gold-1",
+    "productId": "psu-corsair-rm850e-gold",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=RM850e",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cab-ant-esports-ice-110-1",
+    "productId": "cab-ant-esports-ice-110",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Ant+Esports+ICE+110",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cab-deepcool-cc560-1",
+    "productId": "cab-deepcool-cc560",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=Deepcool+CC560",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cab-lianli-lancool-216-1",
+    "productId": "cab-lianli-lancool-216",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=Lancool+216",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cool-deepcool-ag400-1",
+    "productId": "cool-deepcool-ag400",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=Deepcool+AG400",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cool-deepcool-ag620-1",
+    "productId": "cool-deepcool-ag620",
+    "retailerId": "ret-vedant",
+    "url": "https://www.vedantcomputers.com/index.php?route=product/search&search=Deepcool+AG620",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-cool-deepcool-ls520-240aio-1",
+    "productId": "cool-deepcool-ls520-240aio",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=Deepcool+LS520",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mon-lg-24gn65r-1",
+    "productId": "mon-lg-24gn65r",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=LG+UltraGear+24GN65R",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mon-gigabyte-m27q-rev2-1",
+    "productId": "mon-gigabyte-m27q-rev2",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Gigabyte+M27Q+27+inch",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mon-gigabyte-m27q-rev2-2",
+    "productId": "mon-gigabyte-m27q-rev2",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/index.php?route=product/search&search=M27Q",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-mon-lg-27gr93u-4k-1",
+    "productId": "mon-lg-27gr93u-4k",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=LG+27GR93U+4K+144Hz",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-desk-techverse-vanguard-4060-1",
+    "productId": "desk-techverse-vanguard-4060",
+    "retailerId": "ret-mdcomp",
+    "url": "https://mdcomputers.in/",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-acc-keychron-v1-max-1",
+    "productId": "acc-keychron-v1-max",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Keychron+V1+Max",
+    "isAffiliate": true
+  },
+  {
+    "id": "lnk-acc-logitech-g304-1",
+    "productId": "acc-logitech-g304",
+    "retailerId": "ret-amazon",
+    "url": "https://www.amazon.in/s?k=Logitech+G304+Lightspeed",
+    "isAffiliate": true
+  }
+]

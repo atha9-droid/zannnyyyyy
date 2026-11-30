@@ -1,0 +1,41 @@
+{
+  "path": "tsconfig.json",
+  "extension": ".json",
+  "language": "json",
+  "sizeBytes": 592,
+  "lineCount": 30,
+  "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"experimentalDecorators\": true,\n    \"useDefineForClassFields\": false,\n    \"module\": \"ESNext\",\n    \"types\": [\"vite/client\"],\n    \"lib\": [\n      \"ES2022\",\n      \"DOM\",\n      \"DOM.Iterable\"\n    ],\n    \"skipLibCheck\": true,\n    \"moduleResolution\": \"bundler\",\n    \"isolatedModules\": true,\n    \"moduleDetection\": \"force\",\n    \"allowJs\": true,\n    \"jsx\": \"react-jsx\",\n    \"paths\": {\n      \"@/*\": [\n        \"./*\"\n      ]\n    },\n    \"allowImportingTsExtensions\": true,\n    \"resolveJsonModule\": true,\n    \"noEmit\": true\n  },\n  \"exclude\": [\"dist\"]\n}\n",
+  "parsedJson": {
+    "compilerOptions": {
+      "target": "ES2022",
+      "experimentalDecorators": true,
+      "useDefineForClassFields": false,
+      "module": "ESNext",
+      "types": [
+        "vite/client"
+      ],
+      "lib": [
+        "ES2022",
+        "DOM",
+        "DOM.Iterable"
+      ],
+      "skipLibCheck": true,
+      "moduleResolution": "bundler",
+      "isolatedModules": true,
+      "moduleDetection": "force",
+      "allowJs": true,
+      "jsx": "react-jsx",
+      "paths": {
+        "@/*": [
+          "./*"
+        ]
+      },
+      "allowImportingTsExtensions": true,
+      "resolveJsonModule": true,
+      "noEmit": true
+    },
+    "exclude": [
+      "dist"
+    ]
+  }
+}

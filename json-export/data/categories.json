@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat-laptops",
+    "slug": "laptops",
+    "name": "Laptops",
+    "group": "devices",
+    "description": "Gaming, coding, creator, and ultrabook laptops priced in INR.",
+    "defaultWeights": {
+      "performance": 0.35,
+      "usage": 0.25,
+      "value": 0.2,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-desktops",
+    "slug": "desktops",
+    "name": "Desktop Computers",
+    "group": "devices",
+    "description": "Pre-configured gaming towers and workstation desktops.",
+    "defaultWeights": {
+      "performance": 0.4,
+      "usage": 0.25,
+      "value": 0.15,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-smartphones",
+    "slug": "smartphones",
+    "name": "Smartphones",
+    "group": "devices",
+    "description": "5G gaming, camera, and all-rounder smartphones in India.",
+    "defaultWeights": {
+      "performance": 0.3,
+      "usage": 0.25,
+      "value": 0.25,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-tablets",
+    "slug": "tablets",
+    "name": "Tablets",
+    "group": "devices",
+    "description": "Study, illustration, and media tablets.",
+    "defaultWeights": {
+      "performance": 0.25,
+      "usage": 0.3,
+      "value": 0.2,
+      "features": 0.15,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-cpus",
+    "slug": "cpus",
+    "name": "Processors (CPUs)",
+    "group": "components",
+    "description": "AMD Ryzen and Intel Core desktop processors.",
+    "defaultWeights": {
+      "performance": 0.4,
+      "usage": 0.2,
+      "value": 0.2,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-gpus",
+    "slug": "gpus",
+    "name": "Graphics Cards (GPUs)",
+    "group": "components",
+    "description": "NVIDIA GeForce RTX and AMD Radeon RX discrete GPUs.",
+    "defaultWeights": {
+      "performance": 0.45,
+      "usage": 0.2,
+      "value": 0.2,
+      "features": 0.05,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-motherboards",
+    "slug": "motherboards",
+    "name": "Motherboards",
+    "group": "components",
+    "description": "AM4, AM5, and LGA1700 ATX/mATX motherboards.",
+    "defaultWeights": {
+      "performance": 0.2,
+      "usage": 0.25,
+      "value": 0.25,
+      "features": 0.2,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-ram",
+    "slug": "ram",
+    "name": "Memory (RAM)",
+    "group": "components",
+    "description": "DDR4 and DDR5 desktop memory kits.",
+    "defaultWeights": {
+      "performance": 0.3,
+      "usage": 0.2,
+      "value": 0.3,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-ssds",
+    "slug": "ssds",
+    "name": "SSDs",
+    "group": "components",
+    "description": "NVMe PCIe Gen3 and Gen4 solid-state drives.",
+    "defaultWeights": {
+      "performance": 0.35,
+      "usage": 0.2,
+      "value": 0.25,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-hdds",
+    "slug": "hdds",
+    "name": "Hard Drives (HDDs)",
+    "group": "components",
+    "description": "High-capacity SATA archive drives.",
+    "defaultWeights": {
+      "performance": 0.15,
+      "usage": 0.25,
+      "value": 0.35,
+      "features": 0.1,
+      "reliability": 0.15
+    }
+  },
+  {
+    "id": "cat-monitors",
+    "slug": "monitors",
+    "name": "Monitors",
+    "group": "peripherals",
+    "description": "High-refresh 1080p, 1440p, and 4K IPS gaming & creator displays.",
+    "defaultWeights": {
+      "performance": 0.3,
+      "usage": 0.25,
+      "value": 0.2,
+      "features": 0.15,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-psus",
+    "slug": "psus",
+    "name": "Power Supplies (PSUs)",
+    "group": "components",
+    "description": "80+ Bronze and Gold certified ATX power supplies.",
+    "defaultWeights": {
+      "performance": 0.2,
+      "usage": 0.2,
+      "value": 0.25,
+      "features": 0.15,
+      "reliability": 0.2
+    }
+  },
+  {
+    "id": "cat-cabinets",
+    "slug": "cabinets",
+    "name": "PC Cabinets",
+    "group": "components",
+    "description": "High-airflow mesh mid-tower and mATX PC cases.",
+    "defaultWeights": {
+      "performance": 0.2,
+      "usage": 0.25,
+      "value": 0.25,
+      "features": 0.2,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-coolers",
+    "slug": "coolers",
+    "name": "CPU Coolers",
+    "group": "components",
+    "description": "Tower air coolers and 240mm AIO liquid coolers.",
+    "defaultWeights": {
+      "performance": 0.35,
+      "usage": 0.2,
+      "value": 0.25,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  },
+  {
+    "id": "cat-accessories",
+    "slug": "accessories",
+    "name": "Accessories",
+    "group": "peripherals",
+    "description": "Mechanical keyboards, gaming mice, and audio gear.",
+    "defaultWeights": {
+      "performance": 0.25,
+      "usage": 0.3,
+      "value": 0.25,
+      "features": 0.1,
+      "reliability": 0.1
+    }
+  }
+]

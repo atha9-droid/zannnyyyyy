@@ -1,0 +1,8 @@
+{
+  "path": "src/lib/firebase-admin.ts",
+  "extension": ".ts",
+  "language": "typescript",
+  "sizeBytes": 302,
+  "lineCount": 12,
+  "content": "import { initializeApp, getApps } from 'firebase-admin/app';\nimport { getAuth } from 'firebase-admin/auth';\nimport firebaseConfig from '../../firebase-applet-config.json';\n\nif (!getApps().length) {\n  initializeApp({\n    projectId: firebaseConfig.projectId,\n  });\n}\n\nexport const adminAuth = getAuth();\n"
+}

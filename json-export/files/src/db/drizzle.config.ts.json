@@ -1,0 +1,8 @@
+{
+  "path": "src/db/drizzle.config.ts",
+  "extension": ".ts",
+  "language": "typescript",
+  "sizeBytes": 901,
+  "lineCount": 38,
+  "content": "import { defineConfig } from 'drizzle-kit';\nimport * as dotenv from 'dotenv';\n\ndotenv.config();\n\nconst sqlHost = process.env.SQL_HOST;\nconst sqlDbName = process.env.SQL_DB_NAME;\nconst user = process.env.SQL_ADMIN_USER;\nconst password = process.env.SQL_ADMIN_PASSWORD;\n\nif (!sqlHost) {\n  throw new Error('SQL_HOST must be set in environment variables.');\n}\nif (!sqlDbName) {\n  throw new Error('SQL_DB_NAME must be set in environment variables.');\n}\nif (!user) {\n  throw new Error('SQL_ADMIN_USER must be set in environment variables.');\n}\nif (!password) {\n  throw new Error('SQL_ADMIN_PASSWORD must be set in environment variables.');\n}\n\nexport default defineConfig({\n  schema: './src/db/schema.ts',\n  out: './drizzle',\n  dialect: 'postgresql',\n  schemaFilter: ['public'],\n  dbCredentials: {\n    host: sqlHost,\n    user,\n    password,\n    database: sqlDbName,\n    ssl: false,\n  },\n  verbose: true,\n});\n"
+}

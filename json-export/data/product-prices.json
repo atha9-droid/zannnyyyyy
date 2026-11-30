@@ -1,0 +1,742 @@
+[
+  {
+    "id": "prc-lap-lenovo-loq-12450hx-3050-1",
+    "productId": "lap-lenovo-loq-12450hx-3050",
+    "retailerId": "ret-amazon",
+    "priceInr": 58990,
+    "mrpInr": 82990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-lenovo-loq-12450hx-3050-2",
+    "productId": "lap-lenovo-loq-12450hx-3050",
+    "retailerId": "ret-flipkart",
+    "priceInr": 59990,
+    "mrpInr": 82990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-acer-nitro-v-13420h-3050-1",
+    "productId": "lap-acer-nitro-v-13420h-3050",
+    "retailerId": "ret-amazon",
+    "priceInr": 56990,
+    "mrpInr": 79999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-acer-nitro-v-13420h-3050-2",
+    "productId": "lap-acer-nitro-v-13420h-3050",
+    "retailerId": "ret-croma",
+    "priceInr": 58490,
+    "mrpInr": 79999,
+    "verified": false,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "limited_stock"
+  },
+  {
+    "id": "prc-lap-asus-tuf-a15-7535hs-2050-1",
+    "productId": "lap-asus-tuf-a15-7535hs-2050",
+    "retailerId": "ret-amazon",
+    "priceInr": 52490,
+    "mrpInr": 74990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-asus-tuf-a15-7535hs-2050-2",
+    "productId": "lap-asus-tuf-a15-7535hs-2050",
+    "retailerId": "ret-flipkart",
+    "priceInr": 53990,
+    "mrpInr": 74990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-hp-victus-5600h-rx6500m-1",
+    "productId": "lap-hp-victus-5600h-rx6500m",
+    "retailerId": "ret-amazon",
+    "priceInr": 55490,
+    "mrpInr": 76990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-lenovo-loq-7435hs-4060-1",
+    "productId": "lap-lenovo-loq-7435hs-4060",
+    "retailerId": "ret-amazon",
+    "priceInr": 86990,
+    "mrpInr": 118990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-lenovo-loq-7435hs-4060-2",
+    "productId": "lap-lenovo-loq-7435hs-4060",
+    "retailerId": "ret-flipkart",
+    "priceInr": 88990,
+    "mrpInr": 118990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-asus-zenbook-14-oled-ultra5-1",
+    "productId": "lap-asus-zenbook-14-oled-ultra5",
+    "retailerId": "ret-amazon",
+    "priceInr": 79990,
+    "mrpInr": 109990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-asus-zenbook-14-oled-ultra5-2",
+    "productId": "lap-asus-zenbook-14-oled-ultra5",
+    "retailerId": "ret-croma",
+    "priceInr": 81990,
+    "mrpInr": 109990,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-apple-macbook-air-m3-16gb-1",
+    "productId": "lap-apple-macbook-air-m3-16gb",
+    "retailerId": "ret-amazon",
+    "priceInr": 109990,
+    "mrpInr": 134900,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-lap-apple-macbook-air-m3-16gb-2",
+    "productId": "lap-apple-macbook-air-m3-16gb",
+    "retailerId": "ret-croma",
+    "priceInr": 112900,
+    "mrpInr": 134900,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-phn-oneplus-nord-ce4-1",
+    "productId": "phn-oneplus-nord-ce4",
+    "retailerId": "ret-amazon",
+    "priceInr": 23999,
+    "mrpInr": 26999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-phn-poco-x6-pro-1",
+    "productId": "phn-poco-x6-pro",
+    "retailerId": "ret-flipkart",
+    "priceInr": 24499,
+    "mrpInr": 32999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-phn-nothing-phone-2a-1",
+    "productId": "phn-nothing-phone-2a",
+    "retailerId": "ret-flipkart",
+    "priceInr": 22999,
+    "mrpInr": 27999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-phn-iqoo-neo-9-pro-1",
+    "productId": "phn-iqoo-neo-9-pro",
+    "retailerId": "ret-amazon",
+    "priceInr": 36999,
+    "mrpInr": 44999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-phn-samsung-s24-1",
+    "productId": "phn-samsung-s24",
+    "retailerId": "ret-amazon",
+    "priceInr": 62999,
+    "mrpInr": 79999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-phn-samsung-s24-2",
+    "productId": "phn-samsung-s24",
+    "retailerId": "ret-flipkart",
+    "priceInr": 61999,
+    "mrpInr": 79999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-tab-xiaomi-pad-6-1",
+    "productId": "tab-xiaomi-pad-6",
+    "retailerId": "ret-amazon",
+    "priceInr": 25999,
+    "mrpInr": 41999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-tab-oneplus-pad-2-1",
+    "productId": "tab-oneplus-pad-2",
+    "retailerId": "ret-amazon",
+    "priceInr": 40999,
+    "mrpInr": 47999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-tab-ipad-air-m2-1",
+    "productId": "tab-ipad-air-m2",
+    "retailerId": "ret-amazon",
+    "priceInr": 57900,
+    "mrpInr": 59900,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-ryzen-5-5600-1",
+    "productId": "cpu-ryzen-5-5600",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 11290,
+    "mrpInr": 16500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-ryzen-5-5600-2",
+    "productId": "cpu-ryzen-5-5600",
+    "retailerId": "ret-vedant",
+    "priceInr": 11490,
+    "mrpInr": 16500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-intel-i5-12400f-1",
+    "productId": "cpu-intel-i5-12400f",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 9790,
+    "mrpInr": 15999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-intel-i5-12400f-2",
+    "productId": "cpu-intel-i5-12400f",
+    "retailerId": "ret-amazon",
+    "priceInr": 10190,
+    "mrpInr": 15999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-ryzen-5-7600-1",
+    "productId": "cpu-ryzen-5-7600",
+    "retailerId": "ret-vedant",
+    "priceInr": 18490,
+    "mrpInr": 24999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-ryzen-5-7600-2",
+    "productId": "cpu-ryzen-5-7600",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 18790,
+    "mrpInr": 24999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-intel-i5-14400f-1",
+    "productId": "cpu-intel-i5-14400f",
+    "retailerId": "ret-primeabgb",
+    "priceInr": 17490,
+    "mrpInr": 23999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-intel-i5-14400f-2",
+    "productId": "cpu-intel-i5-14400f",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 17890,
+    "mrpInr": 23999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-ryzen-7-7800x3d-1",
+    "productId": "cpu-ryzen-7-7800x3d",
+    "retailerId": "ret-vedant",
+    "priceInr": 36990,
+    "mrpInr": 44999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cpu-intel-i7-14700k-1",
+    "productId": "cpu-intel-i7-14700k",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 34490,
+    "mrpInr": 42999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rx-6600-8gb-1",
+    "productId": "gpu-rx-6600-8gb",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 20490,
+    "mrpInr": 28999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rx-6600-8gb-2",
+    "productId": "gpu-rx-6600-8gb",
+    "retailerId": "ret-vedant",
+    "priceInr": 20890,
+    "mrpInr": 28999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rtx-4060-8gb-1",
+    "productId": "gpu-rtx-4060-8gb",
+    "retailerId": "ret-vedant",
+    "priceInr": 28990,
+    "mrpInr": 35999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rtx-4060-8gb-2",
+    "productId": "gpu-rtx-4060-8gb",
+    "retailerId": "ret-amazon",
+    "priceInr": 29990,
+    "mrpInr": 35999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rx-7700-xt-12gb-1",
+    "productId": "gpu-rx-7700-xt-12gb",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 40990,
+    "mrpInr": 49999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rx-7700-xt-12gb-2",
+    "productId": "gpu-rx-7700-xt-12gb",
+    "retailerId": "ret-primeabgb",
+    "priceInr": 41490,
+    "mrpInr": 49999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rx-7800-xt-16gb-1",
+    "productId": "gpu-rx-7800-xt-16gb",
+    "retailerId": "ret-vedant",
+    "priceInr": 48990,
+    "mrpInr": 58999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rx-7800-xt-16gb-2",
+    "productId": "gpu-rx-7800-xt-16gb",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 49490,
+    "mrpInr": 58999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rtx-4070-super-12gb-1",
+    "productId": "gpu-rtx-4070-super-12gb",
+    "retailerId": "ret-vedant",
+    "priceInr": 60990,
+    "mrpInr": 72999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rtx-4070-super-12gb-2",
+    "productId": "gpu-rtx-4070-super-12gb",
+    "retailerId": "ret-primeabgb",
+    "priceInr": 61490,
+    "mrpInr": 72999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-gpu-rtx-4070-ti-super-16gb-1",
+    "productId": "gpu-rtx-4070-ti-super-16gb",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 78990,
+    "mrpInr": 92999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mobo-msi-b550m-pro-vdh-wifi-1",
+    "productId": "mobo-msi-b550m-pro-vdh-wifi",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 9490,
+    "mrpInr": 13500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mobo-gigabyte-b450m-k-1",
+    "productId": "mobo-gigabyte-b450m-k",
+    "retailerId": "ret-vedant",
+    "priceInr": 4790,
+    "mrpInr": 6999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mobo-msi-b650m-gaming-wifi-1",
+    "productId": "mobo-msi-b650m-gaming-wifi",
+    "retailerId": "ret-vedant",
+    "priceInr": 11290,
+    "mrpInr": 15999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mobo-gigabyte-b760m-ds3h-ddr4-1",
+    "productId": "mobo-gigabyte-b760m-ds3h-ddr4",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 11490,
+    "mrpInr": 15500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mobo-msi-pro-z790-p-wifi-ddr5-1",
+    "productId": "mobo-msi-pro-z790-p-wifi-ddr5",
+    "retailerId": "ret-primeabgb",
+    "priceInr": 20490,
+    "mrpInr": 26999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ram-gskill-16gb-ddr4-3200-1",
+    "productId": "ram-gskill-16gb-ddr4-3200",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 3390,
+    "mrpInr": 5200,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ram-corsair-32gb-ddr4-3200-1",
+    "productId": "ram-corsair-32gb-ddr4-3200",
+    "retailerId": "ret-vedant",
+    "priceInr": 6290,
+    "mrpInr": 9500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ram-adata-16gb-ddr5-5200-1",
+    "productId": "ram-adata-16gb-ddr5-5200",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 4690,
+    "mrpInr": 6500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ram-gskill-32gb-ddr5-6000-1",
+    "productId": "ram-gskill-32gb-ddr5-6000",
+    "retailerId": "ret-vedant",
+    "priceInr": 10290,
+    "mrpInr": 14500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ssd-wd-sn580-1tb-1",
+    "productId": "ssd-wd-sn580-1tb",
+    "retailerId": "ret-amazon",
+    "priceInr": 5690,
+    "mrpInr": 8999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ssd-wd-sn580-1tb-2",
+    "productId": "ssd-wd-sn580-1tb",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 5590,
+    "mrpInr": 8999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ssd-crucial-p3-500gb-1",
+    "productId": "ssd-crucial-p3-500gb",
+    "retailerId": "ret-amazon",
+    "priceInr": 3190,
+    "mrpInr": 5200,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-ssd-samsung-990-pro-2tb-1",
+    "productId": "ssd-samsung-990-pro-2tb",
+    "retailerId": "ret-amazon",
+    "priceInr": 16490,
+    "mrpInr": 22999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-hdd-seagate-barracuda-2tb-1",
+    "productId": "hdd-seagate-barracuda-2tb",
+    "retailerId": "ret-amazon",
+    "priceInr": 5290,
+    "mrpInr": 7200,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-psu-msi-mag-a550bn-1",
+    "productId": "psu-msi-mag-a550bn",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 3690,
+    "mrpInr": 5499,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-psu-deepcool-pk650d-1",
+    "productId": "psu-deepcool-pk650d",
+    "retailerId": "ret-vedant",
+    "priceInr": 4490,
+    "mrpInr": 6499,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-psu-msi-mag-a750gl-gold-1",
+    "productId": "psu-msi-mag-a750gl-gold",
+    "retailerId": "ret-vedant",
+    "priceInr": 7690,
+    "mrpInr": 10999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-psu-corsair-rm850e-gold-1",
+    "productId": "psu-corsair-rm850e-gold",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 10490,
+    "mrpInr": 13999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cab-ant-esports-ice-110-1",
+    "productId": "cab-ant-esports-ice-110",
+    "retailerId": "ret-amazon",
+    "priceInr": 3090,
+    "mrpInr": 4999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cab-deepcool-cc560-1",
+    "productId": "cab-deepcool-cc560",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 4190,
+    "mrpInr": 5999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cab-lianli-lancool-216-1",
+    "productId": "cab-lianli-lancool-216",
+    "retailerId": "ret-vedant",
+    "priceInr": 7890,
+    "mrpInr": 10500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cool-deepcool-ag400-1",
+    "productId": "cool-deepcool-ag400",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 1790,
+    "mrpInr": 2599,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cool-deepcool-ag620-1",
+    "productId": "cool-deepcool-ag620",
+    "retailerId": "ret-vedant",
+    "priceInr": 3690,
+    "mrpInr": 4999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-cool-deepcool-ls520-240aio-1",
+    "productId": "cool-deepcool-ls520-240aio",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 6890,
+    "mrpInr": 9500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mon-lg-24gn65r-1",
+    "productId": "mon-lg-24gn65r",
+    "retailerId": "ret-amazon",
+    "priceInr": 12299,
+    "mrpInr": 18500,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mon-gigabyte-m27q-rev2-1",
+    "productId": "mon-gigabyte-m27q-rev2",
+    "retailerId": "ret-amazon",
+    "priceInr": 22990,
+    "mrpInr": 32999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mon-gigabyte-m27q-rev2-2",
+    "productId": "mon-gigabyte-m27q-rev2",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 22490,
+    "mrpInr": 32999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-mon-lg-27gr93u-4k-1",
+    "productId": "mon-lg-27gr93u-4k",
+    "retailerId": "ret-amazon",
+    "priceInr": 44990,
+    "mrpInr": 58999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-desk-techverse-vanguard-4060-1",
+    "productId": "desk-techverse-vanguard-4060",
+    "retailerId": "ret-mdcomp",
+    "priceInr": 68990,
+    "mrpInr": 79999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-acc-keychron-v1-max-1",
+    "productId": "acc-keychron-v1-max",
+    "retailerId": "ret-amazon",
+    "priceInr": 8999,
+    "mrpInr": 10999,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  },
+  {
+    "id": "prc-acc-logitech-g304-1",
+    "productId": "acc-logitech-g304",
+    "retailerId": "ret-amazon",
+    "priceInr": 2595,
+    "mrpInr": 3795,
+    "verified": true,
+    "verifiedAt": "2026-11-26T10:00:00.000Z",
+    "availability": "in_stock"
+  }
+]

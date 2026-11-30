@@ -1,0 +1,317 @@
+{
+  "project": "TECHVERSE",
+  "generatedAt": "2026-11-28T06:57:38.961Z",
+  "combinedFile": "project-files.json",
+  "convertedSourceFiles": [
+    {
+      "sourcePath": ".env.example",
+      "jsonPath": "json-export/files/.env.example.json",
+      "language": "dotenv",
+      "lineCount": 10
+    },
+    {
+      "sourcePath": ".gitignore",
+      "jsonPath": "json-export/files/.gitignore.json",
+      "language": "text",
+      "lineCount": 9
+    },
+    {
+      "sourcePath": "index.html",
+      "jsonPath": "json-export/files/index.html.json",
+      "language": "html",
+      "lineCount": 51
+    },
+    {
+      "sourcePath": "metadata.json",
+      "jsonPath": "json-export/files/metadata.json.json",
+      "language": "json",
+      "lineCount": 7
+    },
+    {
+      "sourcePath": "package.json",
+      "jsonPath": "json-export/files/package.json.json",
+      "language": "json",
+      "lineCount": 47
+    },
+    {
+      "sourcePath": "server.ts",
+      "jsonPath": "json-export/files/server.ts.json",
+      "language": "typescript",
+      "lineCount": 813
+    },
+    {
+      "sourcePath": "src/App.tsx",
+      "jsonPath": "json-export/files/src/App.tsx.json",
+      "language": "tsx",
+      "lineCount": 412
+    },
+    {
+      "sourcePath": "src/components/AdminView.tsx",
+      "jsonPath": "json-export/files/src/components/AdminView.tsx.json",
+      "language": "tsx",
+      "lineCount": 584
+    },
+    {
+      "sourcePath": "src/components/AdvisorView.tsx",
+      "jsonPath": "json-export/files/src/components/AdvisorView.tsx.json",
+      "language": "tsx",
+      "lineCount": 728
+    },
+    {
+      "sourcePath": "src/components/CompareView.tsx",
+      "jsonPath": "json-export/files/src/components/CompareView.tsx.json",
+      "language": "tsx",
+      "lineCount": 275
+    },
+    {
+      "sourcePath": "src/components/DashboardView.tsx",
+      "jsonPath": "json-export/files/src/components/DashboardView.tsx.json",
+      "language": "tsx",
+      "lineCount": 465
+    },
+    {
+      "sourcePath": "src/components/ExploreView.tsx",
+      "jsonPath": "json-export/files/src/components/ExploreView.tsx.json",
+      "language": "tsx",
+      "lineCount": 337
+    },
+    {
+      "sourcePath": "src/components/HomeView.tsx",
+      "jsonPath": "json-export/files/src/components/HomeView.tsx.json",
+      "language": "tsx",
+      "lineCount": 744
+    },
+    {
+      "sourcePath": "src/components/InsightsView.tsx",
+      "jsonPath": "json-export/files/src/components/InsightsView.tsx.json",
+      "language": "tsx",
+      "lineCount": 107
+    },
+    {
+      "sourcePath": "src/components/JsonExportModal.tsx",
+      "jsonPath": "json-export/files/src/components/JsonExportModal.tsx.json",
+      "language": "tsx",
+      "lineCount": 310
+    },
+    {
+      "sourcePath": "src/components/Navbar.tsx",
+      "jsonPath": "json-export/files/src/components/Navbar.tsx.json",
+      "language": "tsx",
+      "lineCount": 261
+    },
+    {
+      "sourcePath": "src/components/PcBuilderView.tsx",
+      "jsonPath": "json-export/files/src/components/PcBuilderView.tsx.json",
+      "language": "tsx",
+      "lineCount": 609
+    },
+    {
+      "sourcePath": "src/components/ToolsView.tsx",
+      "jsonPath": "json-export/files/src/components/ToolsView.tsx.json",
+      "language": "tsx",
+      "lineCount": 956
+    },
+    {
+      "sourcePath": "src/components/ui/Primitives.tsx",
+      "jsonPath": "json-export/files/src/components/ui/Primitives.tsx.json",
+      "language": "tsx",
+      "lineCount": 427
+    },
+    {
+      "sourcePath": "src/contexts/AuthContext.tsx",
+      "jsonPath": "json-export/files/src/contexts/AuthContext.tsx.json",
+      "language": "tsx",
+      "lineCount": 96
+    },
+    {
+      "sourcePath": "src/db/drizzle.config.ts",
+      "jsonPath": "json-export/files/src/db/drizzle.config.ts.json",
+      "language": "typescript",
+      "lineCount": 38
+    },
+    {
+      "sourcePath": "src/db/index.ts",
+      "jsonPath": "json-export/files/src/db/index.ts.json",
+      "language": "typescript",
+      "lineCount": 30
+    },
+    {
+      "sourcePath": "src/db/repository.ts",
+      "jsonPath": "json-export/files/src/db/repository.ts.json",
+      "language": "typescript",
+      "lineCount": 828
+    },
+    {
+      "sourcePath": "src/db/schema.ts",
+      "jsonPath": "json-export/files/src/db/schema.ts.json",
+      "language": "typescript",
+      "lineCount": 329
+    },
+    {
+      "sourcePath": "src/index.css",
+      "jsonPath": "json-export/files/src/index.css.json",
+      "language": "css",
+      "lineCount": 38
+    },
+    {
+      "sourcePath": "src/lib/api.ts",
+      "jsonPath": "json-export/files/src/lib/api.ts.json",
+      "language": "typescript",
+      "lineCount": 65
+    },
+    {
+      "sourcePath": "src/lib/firebase-admin.ts",
+      "jsonPath": "json-export/files/src/lib/firebase-admin.ts.json",
+      "language": "typescript",
+      "lineCount": 12
+    },
+    {
+      "sourcePath": "src/lib/firebase.ts",
+      "jsonPath": "json-export/files/src/lib/firebase.ts.json",
+      "language": "typescript",
+      "lineCount": 9
+    },
+    {
+      "sourcePath": "src/lib/utils.ts",
+      "jsonPath": "json-export/files/src/lib/utils.ts.json",
+      "language": "typescript",
+      "lineCount": 37
+    },
+    {
+      "sourcePath": "src/main.tsx",
+      "jsonPath": "json-export/files/src/main.tsx.json",
+      "language": "tsx",
+      "lineCount": 6
+    },
+    {
+      "sourcePath": "src/middleware/auth.ts",
+      "jsonPath": "json-export/files/src/middleware/auth.ts.json",
+      "language": "typescript",
+      "lineCount": 108
+    },
+    {
+      "sourcePath": "src/server/ai/gemini.ts",
+      "jsonPath": "json-export/files/src/server/ai/gemini.ts.json",
+      "language": "typescript",
+      "lineCount": 300
+    },
+    {
+      "sourcePath": "src/server/db/seed.ts",
+      "jsonPath": "json-export/files/src/server/db/seed.ts.json",
+      "language": "typescript",
+      "lineCount": 2483
+    },
+    {
+      "sourcePath": "src/server/rateLimit.ts",
+      "jsonPath": "json-export/files/src/server/rateLimit.ts.json",
+      "language": "typescript",
+      "lineCount": 34
+    },
+    {
+      "sourcePath": "src/server/services/pcBuilderEngine.ts",
+      "jsonPath": "json-export/files/src/server/services/pcBuilderEngine.ts.json",
+      "language": "typescript",
+      "lineCount": 473
+    },
+    {
+      "sourcePath": "src/server/services/recommendationEngine.ts",
+      "jsonPath": "json-export/files/src/server/services/recommendationEngine.ts.json",
+      "language": "typescript",
+      "lineCount": 366
+    },
+    {
+      "sourcePath": "src/server/services/toolsEngine.ts",
+      "jsonPath": "json-export/files/src/server/services/toolsEngine.ts.json",
+      "language": "typescript",
+      "lineCount": 556
+    },
+    {
+      "sourcePath": "src/shared/types.ts",
+      "jsonPath": "json-export/files/src/shared/types.ts.json",
+      "language": "typescript",
+      "lineCount": 428
+    },
+    {
+      "sourcePath": "tsconfig.json",
+      "jsonPath": "json-export/files/tsconfig.json.json",
+      "language": "json",
+      "lineCount": 30
+    },
+    {
+      "sourcePath": "vite.config.ts",
+      "jsonPath": "json-export/files/vite.config.ts.json",
+      "language": "typescript",
+      "lineCount": 45
+    }
+  ],
+  "datasets": {
+    "categories.json": {
+      "path": "json-export/data/categories.json",
+      "recordCount": 15
+    },
+    "retailers.json": {
+      "path": "json-export/data/retailers.json",
+      "recordCount": 6
+    },
+    "compatibility-rules.json": {
+      "path": "json-export/data/compatibility-rules.json",
+      "recordCount": 8
+    },
+    "products.json": {
+      "path": "json-export/data/products.json",
+      "recordCount": 56
+    },
+    "product-specs.json": {
+      "path": "json-export/data/product-specs.json",
+      "recordCount": 56
+    },
+    "benchmarks.json": {
+      "path": "json-export/data/benchmarks.json",
+      "recordCount": 56
+    },
+    "product-prices.json": {
+      "path": "json-export/data/product-prices.json",
+      "recordCount": 74
+    },
+    "product-links.json": {
+      "path": "json-export/data/product-links.json",
+      "recordCount": 74
+    },
+    "articles.json": {
+      "path": "json-export/data/articles.json",
+      "recordCount": 3
+    }
+  },
+  "binaryAssets": [
+    {
+      "path": "src/assets/images/hero_gaming_setup_1795844717858.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 695769
+    },
+    {
+      "path": "src/assets/images/product_cpu_processor_1795844719477.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 723692
+    },
+    {
+      "path": "src/assets/images/product_gpu_flagship_1795844717414.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 667098
+    },
+    {
+      "path": "src/assets/images/product_laptop_pro_1795844716761.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 614155
+    },
+    {
+      "path": "src/assets/images/product_monitor_ultrawide_1795844721681.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 643293
+    },
+    {
+      "path": "src/assets/images/product_smartphone_flagship_1795844720849.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 575582
+    }
+  ]
+}

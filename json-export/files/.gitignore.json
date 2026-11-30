@@ -1,0 +1,8 @@
+{
+  "path": ".gitignore",
+  "extension": ".gitignore",
+  "language": "text",
+  "sizeBytes": 73,
+  "lineCount": 9,
+  "content": "node_modules/\nbuild/\ndist/\ncoverage/\n.DS_Store\n*.log\n.env*\n!.env.example\n"
+}

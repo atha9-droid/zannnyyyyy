@@ -1,0 +1,8 @@
+{
+  "path": "src/main.tsx",
+  "extension": ".tsx",
+  "language": "tsx",
+  "sizeBytes": 159,
+  "lineCount": 6,
+  "content": "import {createRoot} from 'react-dom/client';\nimport App from './App.tsx';\nimport './index.css';\n\ncreateRoot(document.getElementById('root')!).render(<App />);\n"
+}

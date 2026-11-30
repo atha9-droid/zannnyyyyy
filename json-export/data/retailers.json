@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ret-amazon",
+    "name": "Amazon.in",
+    "domain": "amazon.in",
+    "country": "IN",
+    "trusted": true
+  },
+  {
+    "id": "ret-flipkart",
+    "name": "Flipkart",
+    "domain": "flipkart.com",
+    "country": "IN",
+    "trusted": true
+  },
+  {
+    "id": "ret-mdcomp",
+    "name": "MDComputers",
+    "domain": "mdcomputers.in",
+    "country": "IN",
+    "trusted": true
+  },
+  {
+    "id": "ret-vedant",
+    "name": "Vedant Computers",
+    "domain": "vedantcomputers.com",
+    "country": "IN",
+    "trusted": true
+  },
+  {
+    "id": "ret-primeabgb",
+    "name": "PrimeABGB",
+    "domain": "primeabgb.com",
+    "country": "IN",
+    "trusted": true
+  },
+  {
+    "id": "ret-croma",
+    "name": "Croma",
+    "domain": "croma.com",
+    "country": "IN",
+    "trusted": true
+  }
+]

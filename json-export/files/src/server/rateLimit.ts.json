@@ -1,0 +1,8 @@
+{
+  "path": "src/server/rateLimit.ts",
+  "extension": ".ts",
+  "language": "typescript",
+  "sizeBytes": 1072,
+  "lineCount": 34,
+  "content": "import type { Request, Response, NextFunction } from 'express';\n\ninterface Bucket {\n  count: number;\n  resetAt: number;\n}\n\nconst buckets = new Map<string, Bucket>();\n\nexport function createRateLimiter(options: { windowMs: number; maxRequests: number; keyPrefix: string }) {\n  return (req: Request, res: Response, next: NextFunction) => {\n    const ip = (req.headers['x-forwarded-for'] as string)?.split(',')[0]?.trim() || req.ip || 'unknown';\n    const key = `${options.keyPrefix}:${ip}`;\n    const now = Date.now();\n    const existing = buckets.get(key);\n\n    if (!existing || now > existing.resetAt) {\n      buckets.set(key, { count: 1, resetAt: now + options.windowMs });\n      return next();\n    }\n\n    if (existing.count >= options.maxRequests) {\n      const retryAfterSec = Math.max(1, Math.ceil((existing.resetAt - now) / 1000));\n      res.setHeader('Retry-After', String(retryAfterSec));\n      return res.status(429).json({\n        error: `Too many requests. Please retry in ${retryAfterSec} seconds.`,\n      });\n    }\n\n    existing.count += 1;\n    next();\n  };\n}\n"
+}

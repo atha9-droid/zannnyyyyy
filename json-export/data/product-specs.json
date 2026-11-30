@@ -1,0 +1,754 @@
+[
+  {
+    "productId": "lap-lenovo-loq-12450hx-3050",
+    "specs": {
+      "cpu": "Intel Core i5-12450HX (8C/12T)",
+      "gpu": "NVIDIA GeForce RTX 3050 6GB (95W)",
+      "ramGb": 16,
+      "ramType": "DDR5",
+      "storageGb": 512,
+      "storageType": "NVMe PCIe Gen4 SSD",
+      "displaySizeInches": 15.6,
+      "resolution": "1920x1080",
+      "refreshRateHz": 144,
+      "panelType": "IPS 100% sRGB 300 nits",
+      "batteryWh": 60,
+      "weightKg": 2.38,
+      "upgradeability": "2x DDR5 SO-DIMM (up to 32GB), 2x M.2 NVMe",
+      "ports": "3x USB-A, 1x USB-C PD/DP, HDMI 2.1, RJ45 Ethernet"
+    }
+  },
+  {
+    "productId": "lap-acer-nitro-v-13420h-3050",
+    "specs": {
+      "cpu": "Intel Core i5-13420H (8C/12T)",
+      "gpu": "NVIDIA GeForce RTX 3050 6GB (75W)",
+      "ramGb": 16,
+      "ramType": "DDR5",
+      "storageGb": 512,
+      "storageType": "NVMe PCIe Gen4 SSD",
+      "displaySizeInches": 15.6,
+      "resolution": "1920x1080",
+      "refreshRateHz": 144,
+      "panelType": "IPS 45% NTSC 250 nits",
+      "batteryWh": 57,
+      "weightKg": 2.11,
+      "upgradeability": "2x DDR5 SO-DIMM (up to 32GB), 2x M.2 NVMe",
+      "ports": "3x USB-A, 1x Thunderbolt 4, HDMI 2.1, RJ45"
+    }
+  },
+  {
+    "productId": "lap-asus-tuf-a15-7535hs-2050",
+    "specs": {
+      "cpu": "AMD Ryzen 5 7535HS (6C/12T)",
+      "gpu": "NVIDIA GeForce RTX 2050 4GB (70W)",
+      "ramGb": 16,
+      "ramType": "DDR5",
+      "storageGb": 512,
+      "storageType": "NVMe PCIe Gen4 SSD",
+      "displaySizeInches": 15.6,
+      "resolution": "1920x1080",
+      "refreshRateHz": 144,
+      "panelType": "IPS 45% NTSC 250 nits",
+      "batteryWh": 48,
+      "weightKg": 2.3,
+      "upgradeability": "2x DDR5 SO-DIMM, 2x M.2 NVMe",
+      "ports": "3x USB-A, 1x USB-C DP, HDMI 2.1, RJ45"
+    }
+  },
+  {
+    "productId": "lap-hp-victus-5600h-rx6500m",
+    "specs": {
+      "cpu": "AMD Ryzen 5 5600H (6C/12T)",
+      "gpu": "NVIDIA GeForce RTX 3050 4GB (75W)",
+      "ramGb": 16,
+      "ramType": "DDR4",
+      "storageGb": 512,
+      "storageType": "NVMe PCIe Gen3 SSD",
+      "displaySizeInches": 15.6,
+      "resolution": "1920x1080",
+      "refreshRateHz": 144,
+      "panelType": "IPS 45% NTSC 250 nits",
+      "batteryWh": 70,
+      "weightKg": 2.29,
+      "upgradeability": "2x DDR4 SO-DIMM, 1x M.2 NVMe",
+      "ports": "2x USB-A, 1x USB-C DP, HDMI 2.1, SD Reader, RJ45"
+    }
+  },
+  {
+    "productId": "lap-lenovo-loq-7435hs-4060",
+    "specs": {
+      "cpu": "AMD Ryzen 7 7435HS (8C/16T)",
+      "gpu": "NVIDIA GeForce RTX 4060 8GB (105W)",
+      "ramGb": 24,
+      "ramType": "DDR5",
+      "storageGb": 512,
+      "storageType": "NVMe PCIe Gen4 SSD",
+      "displaySizeInches": 15.6,
+      "resolution": "1920x1080",
+      "refreshRateHz": 144,
+      "panelType": "IPS 100% sRGB G-Sync 300 nits",
+      "batteryWh": 60,
+      "weightKg": 2.38,
+      "upgradeability": "2x DDR5 SO-DIMM, 2x M.2 NVMe",
+      "ports": "3x USB-A, 1x USB-C PD 140W, HDMI 2.1, RJ45"
+    }
+  },
+  {
+    "productId": "lap-asus-zenbook-14-oled-ultra5",
+    "specs": {
+      "cpu": "Intel Core Ultra 5 125H (14C/18T)",
+      "gpu": "Intel Arc Integrated Graphics",
+      "ramGb": 16,
+      "ramType": "LPDDR5X",
+      "storageGb": 1000,
+      "storageType": "NVMe PCIe Gen4 SSD",
+      "displaySizeInches": 14,
+      "resolution": "1920x1200",
+      "refreshRateHz": 60,
+      "panelType": "OLED 100% DCI-P3 600 nits HDR",
+      "batteryWh": 75,
+      "weightKg": 1.2,
+      "upgradeability": "Soldered RAM, 1x M.2 NVMe replaceable",
+      "ports": "2x Thunderbolt 4, 1x USB-A, HDMI 2.1, 3.5mm"
+    }
+  },
+  {
+    "productId": "lap-apple-macbook-air-m3-16gb",
+    "specs": {
+      "cpu": "Apple M3 (8-Core CPU / 10-Core GPU)",
+      "gpu": "Apple 10-Core Integrated GPU",
+      "ramGb": 16,
+      "ramType": "Unified",
+      "storageGb": 512,
+      "storageType": "Apple NVMe SSD",
+      "displaySizeInches": 13.6,
+      "resolution": "2560x1664",
+      "refreshRateHz": 60,
+      "panelType": "Liquid Retina IPS 500 nits P3",
+      "batteryWh": 52.6,
+      "weightKg": 1.24,
+      "upgradeability": "Non-upgradeable",
+      "ports": "MagSafe 3, 2x Thunderbolt / USB 4, 3.5mm"
+    }
+  },
+  {
+    "productId": "phn-oneplus-nord-ce4",
+    "specs": {
+      "cpu": "Qualcomm Snapdragon 7 Gen 3",
+      "gpu": "Adreno 720",
+      "ramGb": 8,
+      "ramType": "LPDDR5",
+      "storageGb": 256,
+      "storageType": "UFS 3.1",
+      "displaySizeInches": 6.7,
+      "resolution": "2412x1080",
+      "refreshRateHz": 120,
+      "panelType": "Fluid AMOLED 1100 nits",
+      "batteryMah": 5500,
+      "weightGrams": 186,
+      "upgradeability": "microSD up to 1TB",
+      "ports": "USB-C 2.0, Dual 5G SIM"
+    }
+  },
+  {
+    "productId": "phn-poco-x6-pro",
+    "specs": {
+      "cpu": "MediaTek Dimensity 8300-Ultra",
+      "gpu": "Mali-G615 MC6",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 512,
+      "storageType": "UFS 4.0",
+      "displaySizeInches": 6.67,
+      "resolution": "2712x1220",
+      "refreshRateHz": 120,
+      "panelType": "1.5K CrystalRes AMOLED 1800 nits",
+      "batteryMah": 5000,
+      "weightGrams": 186,
+      "upgradeability": "Non-expandable",
+      "ports": "USB-C, IR Blaster, Dual 5G SIM"
+    }
+  },
+  {
+    "productId": "phn-nothing-phone-2a",
+    "specs": {
+      "cpu": "MediaTek Dimensity 7200 Pro",
+      "gpu": "Mali-G610 MC4",
+      "ramGb": 8,
+      "ramType": "LPDDR5",
+      "storageGb": 256,
+      "storageType": "UFS 2.2",
+      "displaySizeInches": 6.7,
+      "resolution": "2412x1084",
+      "refreshRateHz": 120,
+      "panelType": "Flexible AMOLED 1300 nits",
+      "batteryMah": 5000,
+      "weightGrams": 190,
+      "upgradeability": "Non-expandable",
+      "ports": "USB-C, NFC, Dual 5G SIM"
+    }
+  },
+  {
+    "productId": "phn-iqoo-neo-9-pro",
+    "specs": {
+      "cpu": "Qualcomm Snapdragon 8 Gen 2",
+      "gpu": "Adreno 740",
+      "ramGb": 12,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeInches": 6.78,
+      "resolution": "2800x1260",
+      "refreshRateHz": 144,
+      "panelType": "LTPO AMOLED 3000 nits peak",
+      "batteryMah": 5160,
+      "weightGrams": 190,
+      "upgradeability": "Non-expandable",
+      "ports": "USB-C, IR Blaster, Dual 5G SIM"
+    }
+  },
+  {
+    "productId": "phn-samsung-s24",
+    "specs": {
+      "cpu": "Exynos 2400 (Deca-Core)",
+      "gpu": "Xclipse 940",
+      "ramGb": 8,
+      "ramType": "LPDDR5X",
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeInches": 6.2,
+      "resolution": "2340x1080",
+      "refreshRateHz": 120,
+      "panelType": "Dynamic LTPO AMOLED 2X 2600 nits",
+      "batteryMah": 4000,
+      "weightGrams": 167,
+      "upgradeability": "Non-expandable",
+      "ports": "USB-C 3.2 (DeX), Wireless Charging, Dual 5G/eSIM"
+    }
+  },
+  {
+    "productId": "tab-xiaomi-pad-6",
+    "specs": {
+      "cpu": "Snapdragon 870",
+      "ramGb": 8,
+      "storageGb": 256,
+      "displaySizeInches": 11,
+      "resolution": "2880x1800",
+      "refreshRateHz": 144,
+      "panelType": "IPS LCD 550 nits",
+      "batteryMah": 8840,
+      "weightGrams": 490
+    }
+  },
+  {
+    "productId": "tab-oneplus-pad-2",
+    "specs": {
+      "cpu": "Qualcomm Snapdragon 8 Gen 3",
+      "ramGb": 12,
+      "storageGb": 256,
+      "displaySizeInches": 12.1,
+      "resolution": "3000x2120",
+      "refreshRateHz": 144,
+      "panelType": "IPS LCD 900 nits",
+      "batteryMah": 9510,
+      "weightGrams": 584
+    }
+  },
+  {
+    "productId": "tab-ipad-air-m2",
+    "specs": {
+      "cpu": "Apple M2",
+      "ramGb": 8,
+      "storageGb": 128,
+      "displaySizeInches": 10.9,
+      "resolution": "2360x1640",
+      "refreshRateHz": 60,
+      "panelType": "Liquid Retina IPS P3",
+      "weightGrams": 462
+    }
+  },
+  {
+    "productId": "cpu-ryzen-5-5600",
+    "specs": {
+      "manufacturer": "AMD",
+      "socket": "AM4",
+      "generation": "Ryzen 5000",
+      "cores": 6,
+      "threads": 12,
+      "baseClockGhz": 3.5,
+      "boostClockGhz": 4.4,
+      "tdpWatts": 65,
+      "integratedGraphics": false
+    }
+  },
+  {
+    "productId": "cpu-intel-i5-12400f",
+    "specs": {
+      "manufacturer": "Intel",
+      "socket": "LGA1700",
+      "generation": "Intel 12th Gen",
+      "cores": 6,
+      "threads": 12,
+      "baseClockGhz": 2.5,
+      "boostClockGhz": 4.4,
+      "tdpWatts": 65,
+      "integratedGraphics": false
+    }
+  },
+  {
+    "productId": "cpu-ryzen-5-7600",
+    "specs": {
+      "manufacturer": "AMD",
+      "socket": "AM5",
+      "generation": "Ryzen 7000",
+      "cores": 6,
+      "threads": 12,
+      "baseClockGhz": 3.8,
+      "boostClockGhz": 5.1,
+      "tdpWatts": 65,
+      "integratedGraphics": true
+    }
+  },
+  {
+    "productId": "cpu-intel-i5-14400f",
+    "specs": {
+      "manufacturer": "Intel",
+      "socket": "LGA1700",
+      "generation": "Intel 14th Gen",
+      "cores": 10,
+      "threads": 16,
+      "baseClockGhz": 2.5,
+      "boostClockGhz": 4.7,
+      "tdpWatts": 65,
+      "integratedGraphics": false
+    }
+  },
+  {
+    "productId": "cpu-ryzen-7-7800x3d",
+    "specs": {
+      "manufacturer": "AMD",
+      "socket": "AM5",
+      "generation": "Ryzen 7000",
+      "cores": 8,
+      "threads": 16,
+      "baseClockGhz": 4.2,
+      "boostClockGhz": 5,
+      "tdpWatts": 120,
+      "integratedGraphics": true
+    }
+  },
+  {
+    "productId": "cpu-intel-i7-14700k",
+    "specs": {
+      "manufacturer": "Intel",
+      "socket": "LGA1700",
+      "generation": "Intel 14th Gen",
+      "cores": 20,
+      "threads": 28,
+      "baseClockGhz": 3.4,
+      "boostClockGhz": 5.6,
+      "tdpWatts": 253,
+      "integratedGraphics": true
+    }
+  },
+  {
+    "productId": "gpu-rx-6600-8gb",
+    "specs": {
+      "manufacturer": "AMD",
+      "vramGb": 8,
+      "memoryType": "GDDR6",
+      "tdpWatts": 132,
+      "cardLengthMm": 269,
+      "recommendedPsuWatts": 500,
+      "powerConnectors": "1x 8-pin PCIe"
+    }
+  },
+  {
+    "productId": "gpu-rtx-4060-8gb",
+    "specs": {
+      "manufacturer": "NVIDIA",
+      "vramGb": 8,
+      "memoryType": "GDDR6",
+      "tdpWatts": 115,
+      "cardLengthMm": 221,
+      "recommendedPsuWatts": 550,
+      "powerConnectors": "1x 8-pin PCIe"
+    }
+  },
+  {
+    "productId": "gpu-rx-7700-xt-12gb",
+    "specs": {
+      "manufacturer": "AMD",
+      "vramGb": 12,
+      "memoryType": "GDDR6",
+      "tdpWatts": 245,
+      "cardLengthMm": 280,
+      "recommendedPsuWatts": 700,
+      "powerConnectors": "2x 8-pin PCIe"
+    }
+  },
+  {
+    "productId": "gpu-rx-7800-xt-16gb",
+    "specs": {
+      "manufacturer": "AMD",
+      "vramGb": 16,
+      "memoryType": "GDDR6",
+      "tdpWatts": 263,
+      "cardLengthMm": 302,
+      "recommendedPsuWatts": 700,
+      "powerConnectors": "2x 8-pin PCIe"
+    }
+  },
+  {
+    "productId": "gpu-rtx-4070-super-12gb",
+    "specs": {
+      "manufacturer": "NVIDIA",
+      "vramGb": 12,
+      "memoryType": "GDDR6X",
+      "tdpWatts": 220,
+      "cardLengthMm": 307,
+      "recommendedPsuWatts": 650,
+      "powerConnectors": "1x 16-pin 12VHPWR (adapter included)"
+    }
+  },
+  {
+    "productId": "gpu-rtx-4070-ti-super-16gb",
+    "specs": {
+      "manufacturer": "NVIDIA",
+      "vramGb": 16,
+      "memoryType": "GDDR6X",
+      "tdpWatts": 285,
+      "cardLengthMm": 325,
+      "recommendedPsuWatts": 750,
+      "powerConnectors": "1x 16-pin 12VHPWR"
+    }
+  },
+  {
+    "productId": "mobo-msi-b550m-pro-vdh-wifi",
+    "specs": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "supportedCpuGens": [
+        "Ryzen 3000",
+        "Ryzen 5000"
+      ],
+      "biosUpdateNote": "Ryzen 5000 ready out of box on current batches; BIOS Flashback included.",
+      "ramType": "DDR4",
+      "maxRamGb": 128,
+      "ramSlots": 4,
+      "formFactor": "mATX",
+      "m2Slots": 2,
+      "sataPorts": 4
+    }
+  },
+  {
+    "productId": "mobo-gigabyte-b450m-k",
+    "specs": {
+      "socket": "AM4",
+      "chipset": "B450",
+      "supportedCpuGens": [
+        "Ryzen 3000",
+        "Ryzen 5000"
+      ],
+      "biosUpdateNote": "B450 chipset may require BIOS update for Ryzen 5000 CPUs if older stock.",
+      "ramType": "DDR4",
+      "maxRamGb": 64,
+      "ramSlots": 2,
+      "formFactor": "mATX",
+      "m2Slots": 1,
+      "sataPorts": 4
+    }
+  },
+  {
+    "productId": "mobo-msi-b650m-gaming-wifi",
+    "specs": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "supportedCpuGens": [
+        "Ryzen 7000",
+        "Ryzen 9000"
+      ],
+      "ramType": "DDR5",
+      "maxRamGb": 96,
+      "ramSlots": 2,
+      "formFactor": "mATX",
+      "m2Slots": 2,
+      "sataPorts": 4
+    }
+  },
+  {
+    "productId": "mobo-gigabyte-b760m-ds3h-ddr4",
+    "specs": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "supportedCpuGens": [
+        "Intel 12th Gen",
+        "Intel 13th Gen",
+        "Intel 14th Gen"
+      ],
+      "ramType": "DDR4",
+      "maxRamGb": 128,
+      "ramSlots": 4,
+      "formFactor": "mATX",
+      "m2Slots": 2,
+      "sataPorts": 4
+    }
+  },
+  {
+    "productId": "mobo-msi-pro-z790-p-wifi-ddr5",
+    "specs": {
+      "socket": "LGA1700",
+      "chipset": "Z790",
+      "supportedCpuGens": [
+        "Intel 12th Gen",
+        "Intel 13th Gen",
+        "Intel 14th Gen"
+      ],
+      "ramType": "DDR5",
+      "maxRamGb": 192,
+      "ramSlots": 4,
+      "formFactor": "ATX",
+      "m2Slots": 4,
+      "sataPorts": 6
+    }
+  },
+  {
+    "productId": "ram-gskill-16gb-ddr4-3200",
+    "specs": {
+      "ramGb": 16,
+      "ramType": "DDR4",
+      "speedMhz": 3200,
+      "kitModules": 2
+    }
+  },
+  {
+    "productId": "ram-corsair-32gb-ddr4-3200",
+    "specs": {
+      "ramGb": 32,
+      "ramType": "DDR4",
+      "speedMhz": 3200,
+      "kitModules": 2
+    }
+  },
+  {
+    "productId": "ram-adata-16gb-ddr5-5200",
+    "specs": {
+      "ramGb": 16,
+      "ramType": "DDR5",
+      "speedMhz": 5200,
+      "kitModules": 1
+    }
+  },
+  {
+    "productId": "ram-gskill-32gb-ddr5-6000",
+    "specs": {
+      "ramGb": 32,
+      "ramType": "DDR5",
+      "speedMhz": 6000,
+      "kitModules": 2
+    }
+  },
+  {
+    "productId": "ssd-wd-sn580-1tb",
+    "specs": {
+      "storageGb": 1000,
+      "interface": "NVMe PCIe Gen4",
+      "readSpeedMbps": 4150
+    }
+  },
+  {
+    "productId": "ssd-crucial-p3-500gb",
+    "specs": {
+      "storageGb": 500,
+      "interface": "NVMe PCIe Gen3",
+      "readSpeedMbps": 3500
+    }
+  },
+  {
+    "productId": "ssd-samsung-990-pro-2tb",
+    "specs": {
+      "storageGb": 2000,
+      "interface": "NVMe PCIe Gen4",
+      "readSpeedMbps": 7450
+    }
+  },
+  {
+    "productId": "hdd-seagate-barracuda-2tb",
+    "specs": {
+      "storageGb": 2000,
+      "interface": "SATA III",
+      "readSpeedMbps": 220
+    }
+  },
+  {
+    "productId": "psu-msi-mag-a550bn",
+    "specs": {
+      "wattage": 550,
+      "efficiencyRating": "80+ Bronze",
+      "modular": "Non-Modular",
+      "atx3Support": false
+    }
+  },
+  {
+    "productId": "psu-deepcool-pk650d",
+    "specs": {
+      "wattage": 650,
+      "efficiencyRating": "80+ Bronze",
+      "modular": "Non-Modular",
+      "atx3Support": false
+    }
+  },
+  {
+    "productId": "psu-msi-mag-a750gl-gold",
+    "specs": {
+      "wattage": 750,
+      "efficiencyRating": "80+ Gold",
+      "modular": "Full",
+      "atx3Support": true
+    }
+  },
+  {
+    "productId": "psu-corsair-rm850e-gold",
+    "specs": {
+      "wattage": 850,
+      "efficiencyRating": "80+ Gold",
+      "modular": "Full",
+      "atx3Support": true
+    }
+  },
+  {
+    "productId": "cab-ant-esports-ice-110",
+    "specs": {
+      "supportedFormFactors": [
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 305,
+      "maxCoolerHeightMm": 155,
+      "includedFans": 4
+    }
+  },
+  {
+    "productId": "cab-deepcool-cc560",
+    "specs": {
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 370,
+      "maxCoolerHeightMm": 163,
+      "includedFans": 4
+    }
+  },
+  {
+    "productId": "cab-lianli-lancool-216",
+    "specs": {
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 392,
+      "maxCoolerHeightMm": 180,
+      "includedFans": 3
+    }
+  },
+  {
+    "productId": "cool-deepcool-ag400",
+    "specs": {
+      "coolerType": "Air",
+      "supportedSockets": [
+        "AM4",
+        "AM5",
+        "LGA1700"
+      ],
+      "coolerHeightMm": 150,
+      "maxTdpRating": 220
+    }
+  },
+  {
+    "productId": "cool-deepcool-ag620",
+    "specs": {
+      "coolerType": "Air",
+      "supportedSockets": [
+        "AM4",
+        "AM5",
+        "LGA1700"
+      ],
+      "coolerHeightMm": 157,
+      "maxTdpRating": 260
+    }
+  },
+  {
+    "productId": "cool-deepcool-ls520-240aio",
+    "specs": {
+      "coolerType": "AIO Liquid",
+      "supportedSockets": [
+        "AM4",
+        "AM5",
+        "LGA1700"
+      ],
+      "coolerHeightMm": 57,
+      "radiatorSizeMm": 240,
+      "maxTdpRating": 280
+    }
+  },
+  {
+    "productId": "mon-lg-24gn65r",
+    "specs": {
+      "displaySizeInches": 23.8,
+      "resolution": "1920x1080",
+      "refreshRateHz": 144,
+      "panelType": "IPS 99% sRGB",
+      "ports": "2x HDMI, 1x DisplayPort 1.4"
+    }
+  },
+  {
+    "productId": "mon-gigabyte-m27q-rev2",
+    "specs": {
+      "displaySizeInches": 27,
+      "resolution": "2560x1440",
+      "refreshRateHz": 170,
+      "panelType": "SuperSpeed IPS 95% DCI-P3",
+      "ports": "2x HDMI 2.0, 1x DP 1.4, 1x USB-C KVM"
+    }
+  },
+  {
+    "productId": "mon-lg-27gr93u-4k",
+    "specs": {
+      "displaySizeInches": 27,
+      "resolution": "3840x2160",
+      "refreshRateHz": 144,
+      "panelType": "IPS 95% DCI-P3 400 nits",
+      "ports": "2x HDMI 2.1, 1x DP 1.4, USB 3.0 Hub"
+    }
+  },
+  {
+    "productId": "desk-techverse-vanguard-4060",
+    "specs": {
+      "cpu": "Intel Core i5-12400F",
+      "gpu": "NVIDIA GeForce RTX 4060 8GB",
+      "ramGb": 16,
+      "ramType": "DDR4",
+      "storageGb": 1000,
+      "storageType": "NVMe PCIe Gen4 SSD",
+      "upgradeability": "Full ATX/mATX standard upgradeable"
+    }
+  },
+  {
+    "productId": "acc-keychron-v1-max",
+    "specs": {
+      "ports": "2.4GHz Dongle, Bluetooth 5.1, USB-C",
+      "weightGrams": 770
+    }
+  },
+  {
+    "productId": "acc-logitech-g304",
+    "specs": {
+      "ports": "2.4GHz Lightspeed USB Receiver",
+      "weightGrams": 99
+    }
+  }
+]

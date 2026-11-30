@@ -1,0 +1,8 @@
+{
+  "path": "src/lib/utils.ts",
+  "extension": ".ts",
+  "language": "typescript",
+  "sizeBytes": 1014,
+  "lineCount": 37,
+  "content": "import { clsx, type ClassValue } from 'clsx';\nimport { twMerge } from 'tailwind-merge';\n\nexport function cn(...inputs: ClassValue[]) {\n  return twMerge(clsx(inputs));\n}\n\nexport function formatINR(amount: number | null | undefined): string {\n  if (amount == null || Number.isNaN(amount)) return 'Price unavailable';\n  return new Intl.NumberFormat('en-IN', {\n    style: 'currency',\n    currency: 'INR',\n    maximumFractionDigits: 0,\n  }).format(Math.round(amount));\n}\n\nexport function formatDateShort(iso: string | null | undefined): string {\n  if (!iso) return 'Unverified';\n  const d = new Date(iso);\n  if (Number.isNaN(d.getTime())) return 'Unverified';\n  return d.toLocaleDateString('en-IN', {\n    day: 'numeric',\n    month: 'short',\n    year: 'numeric',\n  });\n}\n\nexport function isSafeHttpUrl(url: string | null | undefined): boolean {\n  if (!url) return false;\n  try {\n    const parsed = new URL(url);\n    return parsed.protocol === 'http:' || parsed.protocol === 'https:';\n  } catch {\n    return false;\n  }\n}\n"
+}

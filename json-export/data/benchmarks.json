@@ -1,0 +1,489 @@
+[
+  {
+    "id": "bm-lap-loq-3050",
+    "productId": "lap-lenovo-loq-12450hx-3050",
+    "singleCoreScore": 1680,
+    "multiCoreScore": 10850,
+    "gpuScore1080p": 68,
+    "gamingIndex": 74,
+    "productivityIndex": 78,
+    "batteryIndex": 52,
+    "displayIndex": 82,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / 1080p avg)"
+  },
+  {
+    "id": "bm-lap-nitro-v",
+    "productId": "lap-acer-nitro-v-13420h-3050",
+    "singleCoreScore": 1740,
+    "multiCoreScore": 11200,
+    "gpuScore1080p": 64,
+    "gamingIndex": 71,
+    "productivityIndex": 77,
+    "batteryIndex": 56,
+    "displayIndex": 62,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / 1080p avg)"
+  },
+  {
+    "id": "bm-lap-tuf-a15",
+    "productId": "lap-asus-tuf-a15-7535hs-2050",
+    "singleCoreScore": 1510,
+    "multiCoreScore": 9900,
+    "gpuScore1080p": 51,
+    "gamingIndex": 59,
+    "productivityIndex": 70,
+    "batteryIndex": 66,
+    "displayIndex": 60,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / 1080p avg)"
+  },
+  {
+    "id": "bm-lap-victus",
+    "productId": "lap-hp-victus-5600h-rx6500m",
+    "singleCoreScore": 1420,
+    "multiCoreScore": 9400,
+    "gpuScore1080p": 58,
+    "gamingIndex": 64,
+    "productivityIndex": 68,
+    "batteryIndex": 74,
+    "displayIndex": 62,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / 1080p avg)"
+  },
+  {
+    "id": "bm-lap-loq-4060",
+    "productId": "lap-lenovo-loq-7435hs-4060",
+    "singleCoreScore": 1620,
+    "multiCoreScore": 13800,
+    "gpuScore1080p": 86,
+    "gpuScore1440p": 76,
+    "gamingIndex": 88,
+    "productivityIndex": 87,
+    "batteryIndex": 42,
+    "displayIndex": 84,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / 3DMark Time Spy)"
+  },
+  {
+    "id": "bm-lap-zenbook",
+    "productId": "lap-asus-zenbook-14-oled-ultra5",
+    "singleCoreScore": 1760,
+    "multiCoreScore": 13400,
+    "gpuScore1080p": 38,
+    "gamingIndex": 42,
+    "productivityIndex": 84,
+    "batteryIndex": 91,
+    "displayIndex": 95,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / Battery Rundown)"
+  },
+  {
+    "id": "bm-lap-mba-m3",
+    "productId": "lap-apple-macbook-air-m3-16gb",
+    "singleCoreScore": 1920,
+    "multiCoreScore": 10900,
+    "gpuScore1080p": 45,
+    "gamingIndex": 44,
+    "productivityIndex": 89,
+    "batteryIndex": 97,
+    "displayIndex": 90,
+    "sourceLabel": "DEMO BENCHMARK (Geekbench 6 / Final Cut Export)"
+  },
+  {
+    "id": "bm-phn-nord-ce4",
+    "productId": "phn-oneplus-nord-ce4",
+    "singleCoreScore": 1140,
+    "multiCoreScore": 3180,
+    "gamingIndex": 76,
+    "productivityIndex": 78,
+    "batteryIndex": 92,
+    "displayIndex": 84,
+    "sourceLabel": "DEMO BENCHMARK (AnTuTu ~830k / Geekbench 6)"
+  },
+  {
+    "id": "bm-phn-poco-x6pro",
+    "productId": "phn-poco-x6-pro",
+    "singleCoreScore": 1490,
+    "multiCoreScore": 4720,
+    "gamingIndex": 91,
+    "productivityIndex": 86,
+    "batteryIndex": 79,
+    "displayIndex": 88,
+    "sourceLabel": "DEMO BENCHMARK (AnTuTu ~1.4M / 60fps BGMI)"
+  },
+  {
+    "id": "bm-phn-nothing-2a",
+    "productId": "phn-nothing-phone-2a",
+    "singleCoreScore": 1110,
+    "multiCoreScore": 2630,
+    "gamingIndex": 70,
+    "productivityIndex": 75,
+    "batteryIndex": 88,
+    "displayIndex": 85,
+    "sourceLabel": "DEMO BENCHMARK (AnTuTu ~720k / Geekbench 6)"
+  },
+  {
+    "id": "bm-phn-iqoo-neo9",
+    "productId": "phn-iqoo-neo-9-pro",
+    "singleCoreScore": 1990,
+    "multiCoreScore": 5340,
+    "gamingIndex": 95,
+    "productivityIndex": 92,
+    "batteryIndex": 86,
+    "displayIndex": 92,
+    "sourceLabel": "DEMO BENCHMARK (AnTuTu ~1.65M)"
+  },
+  {
+    "id": "bm-phn-s24",
+    "productId": "phn-samsung-s24",
+    "singleCoreScore": 2110,
+    "multiCoreScore": 6520,
+    "gamingIndex": 87,
+    "productivityIndex": 93,
+    "batteryIndex": 74,
+    "displayIndex": 95,
+    "sourceLabel": "DEMO BENCHMARK (Geekbench 6)"
+  },
+  {
+    "id": "bm-tab-xpad6",
+    "productId": "tab-xiaomi-pad-6",
+    "gamingIndex": 76,
+    "productivityIndex": 78,
+    "batteryIndex": 88,
+    "displayIndex": 86,
+    "sourceLabel": "DEMO BENCHMARK"
+  },
+  {
+    "id": "bm-tab-op2",
+    "productId": "tab-oneplus-pad-2",
+    "gamingIndex": 94,
+    "productivityIndex": 92,
+    "batteryIndex": 90,
+    "displayIndex": 89,
+    "sourceLabel": "DEMO BENCHMARK"
+  },
+  {
+    "id": "bm-tab-ipad-air",
+    "productId": "tab-ipad-air-m2",
+    "gamingIndex": 86,
+    "productivityIndex": 94,
+    "batteryIndex": 85,
+    "displayIndex": 88,
+    "sourceLabel": "DEMO BENCHMARK"
+  },
+  {
+    "id": "bm-cpu-5600",
+    "productId": "cpu-ryzen-5-5600",
+    "singleCoreScore": 1510,
+    "multiCoreScore": 11200,
+    "gamingIndex": 74,
+    "productivityIndex": 70,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23)"
+  },
+  {
+    "id": "bm-cpu-12400f",
+    "productId": "cpu-intel-i5-12400f",
+    "singleCoreScore": 1690,
+    "multiCoreScore": 12100,
+    "gamingIndex": 75,
+    "productivityIndex": 73,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23)"
+  },
+  {
+    "id": "bm-cpu-7600",
+    "productId": "cpu-ryzen-5-7600",
+    "singleCoreScore": 1920,
+    "multiCoreScore": 14600,
+    "gamingIndex": 86,
+    "productivityIndex": 82,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23)"
+  },
+  {
+    "id": "bm-cpu-14400f",
+    "productId": "cpu-intel-i5-14400f",
+    "singleCoreScore": 1810,
+    "multiCoreScore": 16100,
+    "gamingIndex": 82,
+    "productivityIndex": 86,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23)"
+  },
+  {
+    "id": "bm-cpu-7800x3d",
+    "productId": "cpu-ryzen-7-7800x3d",
+    "singleCoreScore": 1840,
+    "multiCoreScore": 18200,
+    "gamingIndex": 99,
+    "productivityIndex": 89,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23 / Gaming Suite)"
+  },
+  {
+    "id": "bm-cpu-14700k",
+    "productId": "cpu-intel-i7-14700k",
+    "singleCoreScore": 2150,
+    "multiCoreScore": 34200,
+    "gamingIndex": 93,
+    "productivityIndex": 98,
+    "sourceLabel": "DEMO BENCHMARK (Cinebench R23)"
+  },
+  {
+    "id": "bm-gpu-rx6600",
+    "productId": "gpu-rx-6600-8gb",
+    "gpuScore1080p": 66,
+    "gpuScore1440p": 48,
+    "gpuScore4k": 28,
+    "gamingIndex": 66,
+    "productivityIndex": 55,
+    "sourceLabel": "DEMO BENCHMARK (1080p/1440p raster avg)"
+  },
+  {
+    "id": "bm-gpu-4060",
+    "productId": "gpu-rtx-4060-8gb",
+    "gpuScore1080p": 78,
+    "gpuScore1440p": 61,
+    "gpuScore4k": 36,
+    "gamingIndex": 78,
+    "productivityIndex": 82,
+    "sourceLabel": "DEMO BENCHMARK (1080p/1440p avg)"
+  },
+  {
+    "id": "bm-gpu-7700xt",
+    "productId": "gpu-rx-7700-xt-12gb",
+    "gpuScore1080p": 90,
+    "gpuScore1440p": 84,
+    "gpuScore4k": 58,
+    "gamingIndex": 87,
+    "productivityIndex": 74,
+    "sourceLabel": "DEMO BENCHMARK (1440p Ultra avg)"
+  },
+  {
+    "id": "bm-gpu-7800xt",
+    "productId": "gpu-rx-7800-xt-16gb",
+    "gpuScore1080p": 94,
+    "gpuScore1440p": 91,
+    "gpuScore4k": 68,
+    "gamingIndex": 92,
+    "productivityIndex": 78,
+    "sourceLabel": "DEMO BENCHMARK (1440p/4K avg)"
+  },
+  {
+    "id": "bm-gpu-4070s",
+    "productId": "gpu-rtx-4070-super-12gb",
+    "gpuScore1080p": 97,
+    "gpuScore1440p": 95,
+    "gpuScore4k": 74,
+    "gamingIndex": 96,
+    "productivityIndex": 95,
+    "sourceLabel": "DEMO BENCHMARK (1440p Ultra / Ray Tracing)"
+  },
+  {
+    "id": "bm-gpu-4070tis",
+    "productId": "gpu-rtx-4070-ti-super-16gb",
+    "gpuScore1080p": 100,
+    "gpuScore1440p": 99,
+    "gpuScore4k": 86,
+    "gamingIndex": 99,
+    "productivityIndex": 98,
+    "sourceLabel": "DEMO BENCHMARK (1440p/4K Ultra)"
+  },
+  {
+    "id": "bm-mobo-b550m",
+    "productId": "mobo-msi-b550m-pro-vdh-wifi",
+    "gamingIndex": 78,
+    "productivityIndex": 80,
+    "sourceLabel": "DEMO SPEC INDEX"
+  },
+  {
+    "id": "bm-mobo-b450m",
+    "productId": "mobo-gigabyte-b450m-k",
+    "gamingIndex": 62,
+    "productivityIndex": 60,
+    "sourceLabel": "DEMO SPEC INDEX"
+  },
+  {
+    "id": "bm-mobo-b650m",
+    "productId": "mobo-msi-b650m-gaming-wifi",
+    "gamingIndex": 86,
+    "productivityIndex": 85,
+    "sourceLabel": "DEMO SPEC INDEX"
+  },
+  {
+    "id": "bm-mobo-b760-d4",
+    "productId": "mobo-gigabyte-b760m-ds3h-ddr4",
+    "gamingIndex": 79,
+    "productivityIndex": 80,
+    "sourceLabel": "DEMO SPEC INDEX"
+  },
+  {
+    "id": "bm-mobo-z790",
+    "productId": "mobo-msi-pro-z790-p-wifi-ddr5",
+    "gamingIndex": 92,
+    "productivityIndex": 95,
+    "sourceLabel": "DEMO SPEC INDEX"
+  },
+  {
+    "id": "bm-ram-d4-16",
+    "productId": "ram-gskill-16gb-ddr4-3200",
+    "gamingIndex": 76,
+    "productivityIndex": 70,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-ram-d4-32",
+    "productId": "ram-corsair-32gb-ddr4-3200",
+    "gamingIndex": 82,
+    "productivityIndex": 88,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-ram-d5-16",
+    "productId": "ram-adata-16gb-ddr5-5200",
+    "gamingIndex": 79,
+    "productivityIndex": 76,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-ram-d5-32",
+    "productId": "ram-gskill-32gb-ddr5-6000",
+    "gamingIndex": 96,
+    "productivityIndex": 95,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-ssd-sn580",
+    "productId": "ssd-wd-sn580-1tb",
+    "gamingIndex": 88,
+    "productivityIndex": 86,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-ssd-p3",
+    "productId": "ssd-crucial-p3-500gb",
+    "gamingIndex": 72,
+    "productivityIndex": 68,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-ssd-990pro",
+    "productId": "ssd-samsung-990-pro-2tb",
+    "gamingIndex": 98,
+    "productivityIndex": 99,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-hdd-2tb",
+    "productId": "hdd-seagate-barracuda-2tb",
+    "gamingIndex": 35,
+    "productivityIndex": 62,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-psu-550",
+    "productId": "psu-msi-mag-a550bn",
+    "gamingIndex": 72,
+    "productivityIndex": 74,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-psu-650",
+    "productId": "psu-deepcool-pk650d",
+    "gamingIndex": 82,
+    "productivityIndex": 82,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-psu-750",
+    "productId": "psu-msi-mag-a750gl-gold",
+    "gamingIndex": 94,
+    "productivityIndex": 94,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-psu-850",
+    "productId": "psu-corsair-rm850e-gold",
+    "gamingIndex": 97,
+    "productivityIndex": 97,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-cab-ice110",
+    "productId": "cab-ant-esports-ice-110",
+    "gamingIndex": 70,
+    "productivityIndex": 70,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-cab-cc560",
+    "productId": "cab-deepcool-cc560",
+    "gamingIndex": 84,
+    "productivityIndex": 84,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-cab-216",
+    "productId": "cab-lianli-lancool-216",
+    "gamingIndex": 96,
+    "productivityIndex": 95,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-cool-ag400",
+    "productId": "cool-deepcool-ag400",
+    "gamingIndex": 80,
+    "productivityIndex": 78,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-cool-ag620",
+    "productId": "cool-deepcool-ag620",
+    "gamingIndex": 92,
+    "productivityIndex": 90,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-cool-ls520",
+    "productId": "cool-deepcool-ls520-240aio",
+    "gamingIndex": 95,
+    "productivityIndex": 96,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-mon-lg24",
+    "productId": "mon-lg-24gn65r",
+    "gamingIndex": 82,
+    "productivityIndex": 76,
+    "displayIndex": 82,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-mon-m27q",
+    "productId": "mon-gigabyte-m27q-rev2",
+    "gamingIndex": 92,
+    "productivityIndex": 94,
+    "displayIndex": 91,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-mon-lg4k",
+    "productId": "mon-lg-27gr93u-4k",
+    "gamingIndex": 95,
+    "productivityIndex": 97,
+    "displayIndex": 96,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-desk-vanguard",
+    "productId": "desk-techverse-vanguard-4060",
+    "gamingIndex": 82,
+    "productivityIndex": 80,
+    "sourceLabel": "DEMO BENCHMARK"
+  },
+  {
+    "id": "bm-acc-v1max",
+    "productId": "acc-keychron-v1-max",
+    "gamingIndex": 88,
+    "productivityIndex": 94,
+    "sourceLabel": "DEMO SPEC"
+  },
+  {
+    "id": "bm-acc-g304",
+    "productId": "acc-logitech-g304",
+    "gamingIndex": 84,
+    "productivityIndex": 80,
+    "sourceLabel": "DEMO SPEC"
+  }
+]

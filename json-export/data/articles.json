@@ -1,0 +1,49 @@
+[
+  {
+    "id": "art-gaming-laptop-60k-india",
+    "slug": "how-to-choose-a-gaming-and-coding-laptop-under-60000-inr",
+    "title": "How to Choose a Gaming & Coding Laptop Under ₹60,000 in India",
+    "category": "Buying Guide",
+    "readMinutes": 6,
+    "publishedAt": "2026-11-18T09:00:00.000Z",
+    "author": "Rohan Deshmukh",
+    "excerpt": "GPU TGP wattage, 6GB vs 4GB VRAM, and 100% sRGB panels matter far more than marketing stickers. Here is our verified spec checklist.",
+    "imageUrl": "/src/assets/images/product_laptop_pro_1795844716761.jpg",
+    "content": [
+      "Shopping for a performance laptop under ₹60,000 in India involves navigating confusing spec sheets where two laptops both claim \"RTX 3050\" yet perform 25% apart. The two hidden numbers to check first are VRAM capacity (6GB vs 4GB) and TGP wattage (95W vs 50W).",
+      "For college students balancing coding, Docker containers, and occasional Premiere Pro video edits, 16GB dual-channel RAM is non-negotiable. Prioritize laptops with two accessible SO-DIMM slots and a second M.2 NVMe bay so you can add a 1TB SSD later without discarding the stock drive.",
+      "Display color accuracy is the most overlooked differentiator in this price bracket. Entry-level 45% NTSC panels look washed out during color grading; stepping up to a 100% sRGB 144Hz panel like the Lenovo LOQ 15 makes everyday coding text and creator timelines noticeably crisper."
+    ]
+  },
+  {
+    "id": "art-1440p-gpu-guide-india",
+    "slug": "best-1440p-graphics-cards-in-india-vram-and-power-guide",
+    "title": "1440p Graphics Cards in India: 12GB vs 16GB VRAM & PSU Headroom",
+    "category": "GPU Architecture",
+    "readMinutes": 7,
+    "publishedAt": "2026-11-12T11:30:00.000Z",
+    "author": "Ananya Kulkarni",
+    "excerpt": "Comparing RX 7700 XT, RX 7800 XT, and RTX 4070 Super across Indian street prices, ray tracing, CUDA workloads, and summer thermals.",
+    "imageUrl": "/src/assets/images/product_gpu_flagship_1795844717414.jpg",
+    "content": [
+      "1440p (2560×1440) at 144Hz–180Hz has become the mainstream desktop gaming sweet spot in India as quality 27-inch IPS panels dropped near ₹22,000. At this resolution, 8GB VRAM cards frequently stutter with Ultra texture packs.",
+      "Between ₹40,000 and ₹62,000, buyers face a clear fork: AMD’s RX 7700 XT (12GB) and RX 7800 XT (16GB) maximize pure raster frames per rupee and texture longevity, whereas NVIDIA’s RTX 4070 Super (12GB) leads in ray tracing, DLSS upscaling, lower 220W heat output, and Blender/AI CUDA acceleration.",
+      "Never pair a 250W+ GPU with an unrated budget power supply. Always verify both GPU length in millimetres against your cabinet clearance and budget for a reputable 650W–750W 80+ Bronze/Gold unit."
+    ]
+  },
+  {
+    "id": "art-am4-vs-am5-india",
+    "slug": "am4-vs-am5-vs-lga1700-indian-pc-builder-guide",
+    "title": "AM4 vs AM5 vs LGA1700: Which Platform Wins at ₹70,000 vs ₹1,20,000?",
+    "category": "PC Building",
+    "readMinutes": 5,
+    "publishedAt": "2026-11-05T14:00:00.000Z",
+    "author": "Vikram Nair",
+    "excerpt": "Platform cost matters as much as CPU price. Learn when DDR4 saves money for a faster GPU and when DDR5 AM5 pays off long-term.",
+    "imageUrl": "/src/assets/images/product_cpu_processor_1795844719477.jpg",
+    "content": [
+      "A classic mistake in ₹70,000 Indian gaming PC builds is overspending on a DDR5 platform and ending up stuck with an entry-level graphics card. Under ₹75,000, pairing an Intel Core i5-12400F or Ryzen 5 5600 with a B550/B760 DDR4 board lets you allocate 40–45% of your total budget directly into the GPU.",
+      "Once your total PC budget crosses ₹95,000–₹1,00,000, AMD’s AM5 platform (Ryzen 5 7600 + B650M + DDR5-6000) becomes the clear winner: you gain higher single-core speed today and drop-in CPU upgradeability years down the line without replacing your motherboard or memory."
+    ]
+  }
+]

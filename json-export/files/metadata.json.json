@@ -1,0 +1,16 @@
+{
+  "path": "metadata.json",
+  "extension": ".json",
+  "language": "json",
+  "sizeBytes": 308,
+  "lineCount": 7,
+  "content": "{\n  \"name\": \"TECHVERSE\",\n  \"description\": \"AI-powered technology and gaming hardware recommendation platform built for Indian users with INR pricing, PC Builder, compatibility engine, and hardware tools.\",\n  \"requestFramePermissions\": [],\n  \"majorCapabilities\": [\"MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API\"]\n}\n",
+  "parsedJson": {
+    "name": "TECHVERSE",
+    "description": "AI-powered technology and gaming hardware recommendation platform built for Indian users with INR pricing, PC Builder, compatibility engine, and hardware tools.",
+    "requestFramePermissions": [],
+    "majorCapabilities": [
+      "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+    ]
+  }
+}

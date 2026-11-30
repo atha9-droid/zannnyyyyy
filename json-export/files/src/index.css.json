@@ -1,0 +1,8 @@
+{
+  "path": "src/index.css",
+  "extension": ".css",
+  "language": "css",
+  "sizeBytes": 871,
+  "lineCount": 38,
+  "content": "@import \"tailwindcss\";\n@custom-variant dark (&:where(.dark, .dark *));\n\n@layer base {\n  :root {\n    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;\n    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;\n    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;\n  }\n\n  html {\n    font-family: var(--font-sans);\n    scroll-behavior: smooth;\n  }\n\n  h1, h2, h3, h4, .font-display {\n    font-family: var(--font-display);\n    text-wrap: balance;\n  }\n\n  .font-mono, code, pre {\n    font-family: var(--font-mono);\n  }\n}\n\n.tabular-nums {\n  font-variant-numeric: tabular-nums;\n}\n\n@media (prefers-reduced-motion: reduce) {\n  *, *::before, *::after {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count: 1 !important;\n    transition-duration: 0.01ms !important;\n    scroll-behavior: auto !important;\n  }\n}\n"
+}

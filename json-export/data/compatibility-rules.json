@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rule-cpu-mobo-socket",
+    "code": "CPU_MOBO_SOCKET",
+    "name": "CPU & Motherboard Socket Match",
+    "categoryPair": "cpus ↔ motherboards",
+    "severity": "incompatible",
+    "description": "Verifies physical socket alignment (AM4, AM5, LGA1700) between CPU and motherboard.",
+    "active": true
+  },
+  {
+    "id": "rule-chipset-bios",
+    "code": "CHIPSET_BIOS_SUPPORT",
+    "name": "Chipset Generation & BIOS Check",
+    "categoryPair": "cpus ↔ motherboards",
+    "severity": "warning",
+    "description": "Flags chipsets that may require a BIOS flashback update for newer CPU generations.",
+    "active": true
+  },
+  {
+    "id": "rule-ram-type",
+    "code": "RAM_TYPE_CAPACITY",
+    "name": "RAM DDR Type & Capacity Support",
+    "categoryPair": "ram ↔ motherboards",
+    "severity": "incompatible",
+    "description": "Enforces DDR4 vs DDR5 slot compatibility and maximum supported RAM capacity.",
+    "active": true
+  },
+  {
+    "id": "rule-gpu-clearance",
+    "code": "GPU_CABINET_CLEARANCE",
+    "name": "GPU Length vs Cabinet Clearance",
+    "categoryPair": "gpus ↔ cabinets",
+    "severity": "incompatible",
+    "description": "Compares GPU card length in mm against cabinet maximum GPU length.",
+    "active": true
+  },
+  {
+    "id": "rule-psu-wattage",
+    "code": "PSU_WATTAGE_HEADROOM",
+    "name": "PSU Wattage & Headroom Verification",
+    "categoryPair": "psus ↔ system",
+    "severity": "incompatible",
+    "description": "Ensures PSU rated wattage covers peak CPU+GPU+system draw with safe headroom.",
+    "active": true
+  },
+  {
+    "id": "rule-mobo-formfactor",
+    "code": "MOBO_CABINET_FORM_FACTOR",
+    "name": "Motherboard Form Factor Fit",
+    "categoryPair": "motherboards ↔ cabinets",
+    "severity": "incompatible",
+    "description": "Verifies ATX / mATX / ITX mounting support inside the chosen cabinet.",
+    "active": true
+  },
+  {
+    "id": "rule-cooler-clearance",
+    "code": "COOLER_SOCKET_CLEARANCE",
+    "name": "CPU Cooler Socket & Height Clearance",
+    "categoryPair": "coolers ↔ cpus/cabinets",
+    "severity": "incompatible",
+    "description": "Verifies cooler socket bracket support and air cooler height vs cabinet clearance.",
+    "active": true
+  },
+  {
+    "id": "rule-storage-slots",
+    "code": "STORAGE_INTERFACE_SLOTS",
+    "name": "Storage Interface & M.2 / SATA Slots",
+    "categoryPair": "ssds/hdds ↔ motherboards",
+    "severity": "incompatible",
+    "description": "Checks available M.2 NVMe slots and SATA III headers on the selected motherboard.",
+    "active": true
+  }
+]

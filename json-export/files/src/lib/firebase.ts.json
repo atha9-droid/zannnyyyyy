@@ -1,0 +1,8 @@
+{
+  "path": "src/lib/firebase.ts",
+  "extension": ".ts",
+  "language": "typescript",
+  "sizeBytes": 379,
+  "lineCount": 9,
+  "content": "import { initializeApp } from 'firebase/app';\nimport { getAuth, GoogleAuthProvider } from 'firebase/auth';\nimport firebaseConfig from '../../firebase-applet-config.json';\n\nconst app = initializeApp(firebaseConfig);\nexport const auth = getAuth(app);\nexport const googleAuthProvider = new GoogleAuthProvider();\ngoogleAuthProvider.setCustomParameters({ prompt: 'select_account' });\n"
+}
