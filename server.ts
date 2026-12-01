@@ -65,6 +65,31 @@ app.use((_req, res, next) => {
   next();
 });
 
+// Strict origin-allowlist CORS for split frontend (e.g. Netlify) + Node.js backend deployments
+const allowedOrigins = new Set(
+  [
+    ...(process.env.CORS_ORIGINS || '').split(','),
+    process.env.APP_URL || '',
+  ]
+    .map((o) => o.trim().replace(/\/$/, ''))
+    .filter(Boolean)
+);
+
+app.use('/api', (req, res, next) => {
+  const origin = req.headers.origin?.replace(/\/$/, '');
+  if (origin && allowedOrigins.has(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+    res.setHeader('Access-Control-Expose-Headers', 'Content-Disposition');
+  }
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(204);
+  }
+  next();
+});
+
 const apiLimiter = createRateLimiter({ windowMs: 60_000, maxRequests: 120, keyPrefix: 'api' });
 const aiLimiter = createRateLimiter({ windowMs: 60_000, maxRequests: 25, keyPrefix: 'ai' });
 

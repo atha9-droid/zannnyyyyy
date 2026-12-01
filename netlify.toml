@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Option B: Proxy all /api/* requests from Netlify to your deployed Node.js backend
+# (e.g., Google Cloud Run, Render, or Railway running `node server.ts`).
+# IMPORTANT: Replace `https://YOUR_BACKEND_URL` below with your actual deployed backend URL
+# before deploying to Netlify (or set VITE_API_BASE_URL in Netlify env vars + CORS_ORIGINS on the backend).
+[[redirects]]
+  from = "/api/*"
+  to = "https://YOUR_BACKEND_URL/api/:splat"
+  status = 200
+  force = true
+
+# SPA fallback so client-side navigation and direct URL refreshes serve index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
